@@ -5,23 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>For my Yajaira 🌼💛🤍</title>
 
-  <!-- Google Fonts: Playfair Display (Storybook Serif), Caveat (Handwritten Letters), Quicksand (Clean UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <!-- html2canvas & jsPDF for Official Forever Certificate PNG & PDF Download -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 
   <style>
-    /* ==========================================================================
-       1. DESIGN TOKENS & COLOR SYMBOLISM
-       Yellow (Yajaira) + Blue (Ray) -> Blended Green (Growth & Forever Together)
-       ========================================================================== */
+
     :root {
       --yellow-soft: #FFD966;
       --yellow-gold: #F4C95D;
@@ -70,7 +64,6 @@
       line-height: 1.7;
     }
 
-    /* Ambient Foreground Canvas: Yellow & Blue Sparkles, Floating Daisy Petals & Celebrations */
     #ambient-canvas {
       position: fixed;
       inset: 0;
@@ -80,9 +73,6 @@
       z-index: 2;
     }
 
-    /* ==========================================================================
-       2. SHARED LAYOUT, TYPOGRAPHY, BUTTONS & ANIMATIONS
-       ========================================================================== */
     .container {
       position: relative;
       z-index: 5;
@@ -153,7 +143,6 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* Sunshine Yellow Button */
     .btn-primary {
       background: linear-gradient(135deg, #FFE696 0%, #FFD966 55%, #F4C95D 100%);
       color: var(--text-dark);
@@ -166,7 +155,6 @@
       box-shadow: 0 12px 28px rgba(244, 201, 93, 0.6);
     }
 
-    /* Romantic Blue Button */
     .btn-blue {
       background: linear-gradient(135deg, #3A78B8 0%, #245A91 100%);
       color: var(--pure-white);
@@ -307,7 +295,6 @@
       to { transform: rotate(360deg); }
     }
 
-    /* Animated Banner Keyframes */
     @keyframes cloudDrift {
       0% { transform: translateX(-18px); }
       50% { transform: translateX(22px); }
@@ -368,9 +355,6 @@
     .anim-sway-alt { transform-origin: bottom center; animation: daisySway 5.2s ease-in-out 1.1s infinite; }
     .anim-orbit { transform-origin: center; animation: orbitPulse 4.6s ease-in-out infinite; }
 
-    /* ==========================================================================
-       3. SECTION 1: OPENING EXPERIENCE — POST-EXAM SURPRISE
-       ========================================================================== */
     #section-opening {
       min-height: 100vh;
       display: flex;
@@ -517,9 +501,6 @@
       to { transform: scaleY(1) translateY(0); opacity: 1; }
     }
 
-    /* ==========================================================================
-       4. SECTION 2: SIX FULL PAGES OF HEARTFELT LETTERS (SEQUENTIAL — NO SKIP)
-       ========================================================================== */
     .letter-progress-wrap {
       max-width: 520px;
       margin: 0 auto 22px;
@@ -699,9 +680,6 @@
       color: var(--blue-deep);
     }
 
-    /* ==========================================================================
-       5. SECTION 3: ME & YOU — CLICKABLE FIREWORKS & 6 SCENES
-       ========================================================================== */
     .scene-selector-pills {
       display: flex;
       justify-content: center;
@@ -767,7 +745,6 @@
       display: block;
     }
 
-    /* Clickable Fireworks Canvas Container */
     .fw-interactive-host {
       position: relative;
       width: 100%;
@@ -829,9 +806,6 @@
       color: var(--text-muted);
     }
 
-    /* ==========================================================================
-       6. SECTION 4: A LITTLE DREAM CALLED FAMILY (FIVE HEARTS, ONE HOME)
-       ========================================================================== */
     .family-badges {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -930,9 +904,6 @@
       text-align: center;
     }
 
-    /* ==========================================================================
-       7. SECTION 5: OUR DAISY GARDEN (30 NOTES + GOLDEN DAISY + MINI-GAME)
-       ========================================================================== */
     .playground-tabs {
       display: flex;
       justify-content: center;
@@ -1079,7 +1050,6 @@
       pointer-events: none;
     }
 
-    /* ALL 30 DAISIES BLOOM CELEBRATION */
     .daisy-30-grid.all-bloomed .daisy-tile {
       border-color: var(--yellow-gold);
       background: linear-gradient(180deg, #FFFFFF 0%, #FFF7D4 55%, #ECF6E0 100%);
@@ -1145,7 +1115,6 @@
       justify-content: center;
     }
 
-    /* Golden Secret Daisy */
     .golden-daisy-trigger {
       position: relative;
       width: 146px;
@@ -1174,7 +1143,6 @@
       pointer-events: none;
     }
 
-    /* Catch a Little Happiness Mini-Game */
     .game-canvas-wrap {
       position: relative;
       width: 100%;
@@ -1209,9 +1177,6 @@
 
     .game-overlay.hidden { display: none; }
 
-    /* ==========================================================================
-       8. SECTION 6: THE FINAL SURPRISE — "WILL YOU MARRY ME?" (YES-ONLY + CERT)
-       ========================================================================== */
     .proposal-stage {
       position: relative;
       border-radius: var(--radius-lg);
@@ -1384,7 +1349,6 @@
 
     .proposal-response-card.show { display: block; }
 
-    /* Downloadable Official Forever Certificate */
     .certificate-wrapper {
       background: linear-gradient(135deg, #FFFDF5 0%, #FFFFFF 50%, #F4FAF2 100%);
       border: 3px solid var(--yellow-gold);
@@ -1575,7 +1539,6 @@
       margin-top: 18px;
     }
 
-    /* Fixed Desktop Export Stage (Forces Identical Desktop Certificate on Mobile & Desktop) */
     .cert-export-sandbox {
       position: fixed;
       top: 0;
@@ -1663,9 +1626,6 @@
       font-size: 12.5px !important;
     }
 
-    /* ==========================================================================
-       9. SECTION 7: FINAL SCENE — A LIFETIME OF BLUE AND YELLOW
-       ========================================================================== */
     .finale-panorama {
       position: relative;
       border-radius: var(--radius-lg);
@@ -1711,9 +1671,6 @@
       display: block;
     }
 
-    /* ==========================================================================
-       10. MODAL & TOAST
-       ========================================================================== */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1767,9 +1724,6 @@
       transform: translateX(-50%) translateY(0);
     }
 
-    /* ==========================================================================
-       11. RESPONSIVE & PRINT LAYOUT (MOBILE-FRIENDLY)
-       ========================================================================== */
     @media (max-width: 860px) {
       .family-badges { grid-template-columns: repeat(3, 1fr); }
       .daisy-30-grid { grid-template-columns: repeat(5, 1fr); }
@@ -1852,18 +1806,12 @@
 </head>
 <body>
 
-  <!-- Ambient Canvas for Yellow & Blue Sparkles, Floating Daisy Petals & Celebrations -->
   <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
-  <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- Background Audio Element (Always On, Looped, Unmuted) -->
   <audio id="bgAudio" loop autoplay preload="auto"></audio>
 
-  <!-- ========================================================================
-       1. OPENING EXPERIENCE — A GIFT AFTER YOUR EXAM
-       ======================================================================== -->
   <section id="section-opening" aria-labelledby="opening-heading">
     <div class="opening-card">
       <svg class="corner-daisy tl" viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
@@ -1882,7 +1830,6 @@
         Before anything else, I hope you're proud of yourself. I know today may have been tiring, but you made it through. And because you deserve something beautiful after all your hard work, I made something just for you.
       </p>
 
-      <!-- Floating Yellow & Blue Gift Box -->
       <div class="gift-stage" id="giftBoxTrigger" role="button" tabindex="0" aria-label="Open your little surprise">
         <div class="gift-aura"></div>
         <svg class="gift-svg" viewBox="0 0 190 190" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1918,7 +1865,6 @@
         </button>
       </div>
 
-      <!-- Daisies Growing Around the Bottom -->
       <div class="opening-daisies-row" aria-hidden="true">
         <svg class="grow-daisy" width="36" height="36" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
         <svg class="grow-daisy" width="44" height="44" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
@@ -1929,12 +1875,8 @@
     </div>
   </section>
 
-  <!-- ========================================================================
-       MAIN STORYBOOK EXPERIENCE (UNLOCKED ON CLICK)
-       ======================================================================== -->
   <main id="main-storybook">
 
-    <!-- CORE COLOR SYMBOLISM BANNER -->
     <section class="story-section" style="padding-bottom: 24px;">
       <div class="container">
         <div class="core-quote-banner reveal">
@@ -1943,9 +1885,6 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         2. SIX FULL PAGES OF HEARTFELT LETTERS (SEQUENTIAL — CANNOT SKIP)
-         ====================================================================== -->
     <section id="section-letters" class="story-section" aria-labelledby="letters-heading">
       <div class="container">
         <div class="section-header reveal">
@@ -1954,7 +1893,6 @@
           <p class="section-subtitle">Take your time with every page—each one holds its own animated sky, its own color, and a piece of my heart.</p>
         </div>
 
-        <!-- Non-Clickable Reading Progress Bar (No Skipping Ahead) -->
         <div class="letter-progress-wrap reveal" aria-live="polite">
           <div class="letter-progress-track">
             <div class="letter-progress-fill" id="letterProgressFill"></div>
@@ -1964,7 +1902,6 @@
 
         <div class="storybook-shell reveal">
 
-          <!-- PAGE 1: FIRST, I'M PROUD OF YOU -->
           <article id="letter-page-1" class="letter-page-view active-page">
             <div class="page-visual-banner">
               <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -2016,7 +1953,6 @@
             </div>
           </article>
 
-          <!-- PAGE 2: IF ONLY YOU COULD SEE YOURSELF THROUGH MY EYES -->
           <article id="letter-page-2" class="letter-page-view">
             <div class="page-visual-banner">
               <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -2062,7 +1998,6 @@
             </div>
           </article>
 
-          <!-- PAGE 3: THE COLORS WE BRING INTO EACH OTHER'S LIVES -->
           <article id="letter-page-3" class="letter-page-view">
             <div class="page-visual-banner">
               <canvas id="page3-blend-canvas" aria-label="Animated yellow and blue paint waves blending into green"></canvas>
@@ -2087,7 +2022,6 @@
             </div>
           </article>
 
-          <!-- PAGE 4: IF I COULD CHOOSE A THOUSAND TIMES -->
           <article id="letter-page-4" class="letter-page-view">
             <div class="page-visual-banner">
               <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -2134,7 +2068,6 @@
             </div>
           </article>
 
-          <!-- PAGE 5: THE LITTLE FAMILY I DREAM ABOUT -->
           <article id="letter-page-5" class="letter-page-view">
             <div class="page-visual-banner">
               <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -2180,7 +2113,6 @@
             </div>
           </article>
 
-          <!-- PAGE 6: A LIFETIME IS MADE OF LITTLE MOMENTS -->
           <article id="letter-page-6" class="letter-page-view">
             <div class="page-visual-banner">
               <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -2225,7 +2157,6 @@
             </div>
           </article>
 
-          <!-- Page Controls -->
           <div class="letter-nav-bar">
             <button type="button" class="btn-secondary" id="prevLetterBtn" disabled>
               <i class="fa-solid fa-arrow-left"></i> Previous Page
@@ -2247,12 +2178,8 @@
       </div>
     </section>
 
-    <!-- REMAINING STORY (LOCKED UNTIL ALL 6 LETTER PAGES ARE READ IN ORDER) -->
     <div id="rest-of-story" class="rest-of-story">
 
-      <!-- ======================================================================
-           3. ME & YOU (CLICKABLE BLUE & YELLOW FIREWORKS + 6 SCENES)
-           ====================================================================== -->
       <section id="section-couple" class="story-section" aria-labelledby="couple-heading">
         <div class="container">
           <div class="section-header reveal">
@@ -2273,7 +2200,6 @@
           <div class="couple-stage reveal">
             <div class="couple-viewport">
 
-              <!-- Scene 1: Interactive Clickable Blue & Yellow Fireworks -->
               <div class="couple-scene-item active" data-scene="0">
                 <div class="fw-interactive-host" id="coupleFwHost">
                   <canvas id="couple-fw-canvas" aria-label="Interactive blue and yellow fireworks night sky"></canvas>
@@ -2288,7 +2214,6 @@
                 </div>
               </div>
 
-              <!-- Scene 2: Hugging Beneath a Sunset -->
               <div class="couple-scene-item" data-scene="1">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="sc1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#245A91"/><stop offset="45%" stop-color="#A9D6F5"/><stop offset="82%" stop-color="#FFD966"/><stop offset="100%" stop-color="#F4C95D"/></linearGradient></defs>
@@ -2301,7 +2226,6 @@
                 </svg>
               </div>
 
-              <!-- Scene 3: Holding Hands in a Field of Daisies -->
               <div class="couple-scene-item" data-scene="2">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="sc3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="56%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#A8C686"/></linearGradient></defs>
@@ -2318,7 +2242,6 @@
                 </svg>
               </div>
 
-              <!-- Scene 4: Dancing Beneath the Stars -->
               <div class="couple-scene-item" data-scene="3">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="sc4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0B1930"/><stop offset="100%" stop-color="#1E4775"/></linearGradient></defs>
@@ -2335,7 +2258,6 @@
                 </svg>
               </div>
 
-              <!-- Scene 5: Sitting Together Under a Tree -->
               <div class="couple-scene-item" data-scene="4">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="sc5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="68%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFE89A"/></linearGradient></defs>
@@ -2349,7 +2271,6 @@
                 </svg>
               </div>
 
-              <!-- Scene 6: Walking Toward a Glowing Horizon -->
               <div class="couple-scene-item" data-scene="5">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="sc6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#245A91"/><stop offset="50%" stop-color="#A8C686"/><stop offset="100%" stop-color="#FFD966"/></linearGradient></defs>
@@ -2375,9 +2296,6 @@
         </div>
       </section>
 
-      <!-- ======================================================================
-           4. A LITTLE DREAM CALLED FAMILY (CLEAN, BUG-FREE, HAIR ON BOTH DAUGHTERS)
-           ====================================================================== -->
       <section id="section-family" class="story-section" aria-labelledby="family-heading">
         <div class="container">
           <div class="section-header reveal">
@@ -2386,7 +2304,6 @@
             <p class="section-subtitle">A gentle imagined future of five hearts—loving, laughing, and growing together.</p>
           </div>
 
-          <!-- 5 Clean Family Member Profile Cards -->
           <div class="family-badges reveal">
             <div class="family-member-card">
               <div class="member-avatar" style="background: linear-gradient(135deg, #245A91, #A9D6F5);">
@@ -2425,7 +2342,6 @@
             </div>
           </div>
 
-          <!-- 6 Clean Family Moment Switcher Buttons -->
           <div class="scene-selector-pills reveal" id="familyMomentPills">
             <button type="button" class="scene-pill-btn active" data-moment="0">1. Family Hug</button>
             <button type="button" class="scene-pill-btn" data-moment="1">2. Ray &amp; Rayne Yohan</button>
@@ -2435,11 +2351,9 @@
             <button type="button" class="scene-pill-btn" data-moment="5">6. Walking in Daisies</button>
           </div>
 
-          <!-- Interactive Family Moments Stage (6 Distinct Scenes) -->
           <div class="family-stage reveal">
             <div class="family-viewport">
 
-              <!-- Moment 1: Family Hug & Portrait -->
               <div class="family-moment-view active" data-moment="0">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="fm1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="52%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFE696"/></linearGradient></defs>
@@ -2465,7 +2379,6 @@
                 </svg>
               </div>
 
-              <!-- Moment 2: Ray & Rayne Yohan -->
               <div class="family-moment-view" data-moment="1">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="fm2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="70%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#A8C686"/></linearGradient></defs>
@@ -2482,7 +2395,6 @@
                 </svg>
               </div>
 
-              <!-- Moment 3: Yajaira, Raya Yvette & Rayleigh Yaji -->
               <div class="family-moment-view" data-moment="2">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="fm3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE696"/><stop offset="65%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#A8C686"/></linearGradient></defs>
@@ -2504,7 +2416,6 @@
                 </svg>
               </div>
 
-              <!-- Moment 4: Everyone Laughing Together (Picnic) -->
               <div class="family-moment-view" data-moment="3">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="fm4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="55%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFD966"/></linearGradient></defs>
@@ -2521,7 +2432,6 @@
                 </svg>
               </div>
 
-              <!-- Moment 5: Family Watching Clickable Blue & Yellow Fireworks -->
               <div class="family-moment-view" data-moment="4">
                 <div class="fw-interactive-host" id="familyFwHost">
                   <canvas id="family-fw-canvas" aria-label="Interactive family fireworks night sky"></canvas>
@@ -2536,7 +2446,6 @@
                 </div>
               </div>
 
-              <!-- Moment 6: Walking Through a Daisy Field -->
               <div class="family-moment-view" data-moment="5">
                 <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
                   <defs><linearGradient id="fm6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#245A91"/><stop offset="50%" stop-color="#A8C686"/><stop offset="100%" stop-color="#FFD966"/></linearGradient></defs>
@@ -2559,7 +2468,6 @@
             </div>
           </div>
 
-          <!-- Editable Family Letter -->
           <div class="family-letter-card reveal">
             <svg width="40" height="40" viewBox="0 0 100 100" style="margin-bottom: 10px;" aria-hidden="true"><use href="#svg-daisy"></use></svg>
             <p class="handwritten" style="margin-bottom: 0;">
@@ -2573,9 +2481,6 @@
         </div>
       </section>
 
-      <!-- ======================================================================
-           5. OUR DAISY GARDEN (3 TABS + ALL-30 BLOOM CELEBRATION)
-           ====================================================================== -->
       <section id="section-daisy-playground" class="story-section" aria-labelledby="daisy-heading">
         <div class="container">
           <div class="section-header reveal">
@@ -2590,7 +2495,6 @@
             <button type="button" class="playground-tab" data-tab="pg-game" role="tab" aria-selected="false">🧺 Catch Happiness</button>
           </div>
 
-          <!-- Tab 1: 30 Clickable Daisies + Petal Shower + All-30 Celebration -->
           <div id="pg-garden" class="playground-panel active reveal" role="tabpanel">
             <h3 class="serif-title" style="font-size: 1.45rem; margin-bottom: 6px;">30 Daisies, 30 Reasons I Treasure You</h3>
             <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px;">Tap every daisy to bloom its unique message—unlock all 30 for a special daisy shower!</p>
@@ -2615,7 +2519,6 @@
             </div>
           </div>
 
-          <!-- Tab 2: Special Golden Daisy Secret Letter -->
           <div id="pg-golden" class="playground-panel" role="tabpanel">
             <h3 class="serif-title" style="font-size: 1.45rem; margin-bottom: 8px;">The Golden Daisy Secret</h3>
             <p style="color: var(--text-muted); font-size: 0.94rem;">One special golden daisy holds a secret letter tucked away just for you.</p>
@@ -2625,7 +2528,6 @@
             <p style="font-size: 0.86rem; font-weight: 700; color: var(--yellow-deep);">Tap to Open Secret Letter ✨</p>
           </div>
 
-          <!-- Tab 3: Catch a Little Happiness Mini-Game -->
           <div id="pg-game" class="playground-panel" role="tabpanel">
             <h3 class="serif-title" style="font-size: 1.45rem; margin-bottom: 6px;">Catch Falling Daisies</h3>
             <p style="color: var(--text-muted); font-size: 0.94rem;">Move your basket (mouse, touch drag, or arrow keys) to catch 15 falling daisies!</p>
@@ -2654,16 +2556,13 @@
         </div>
       </section>
 
-      <!-- ======================================================================
-           6. THE FINAL SURPRISE — "WILL YOU MARRY ME?" (YELLOW & BLUE YES + CERT)
-           ====================================================================== -->
       <section id="section-proposal" class="story-section" aria-labelledby="proposal-heading">
         <div class="container">
           <div class="proposal-stage reveal" id="proposalStage">
             <canvas id="proposal-canvas" aria-hidden="true"></canvas>
 
             <div class="proposal-inner">
-              <!-- Step 1: Dark Blue Night Sky + Single Glowing Yellow Daisy -->
+
               <div class="proposal-trigger-wrap" id="proposalTriggerWrap">
                 <div class="eyebrow" style="background: rgba(255,253,245,0.12); color: var(--yellow-soft); border-color: rgba(255,217,102,0.5);">
                   <i class="fa-solid fa-star"></i> One Last Question Under the Stars
@@ -2682,7 +2581,6 @@
                 </button>
               </div>
 
-              <!-- Step 2: Choreographed Proposal Reveal -->
               <div class="proposal-reveal-flow" id="proposalRevealFlow">
                 <div class="green-heart-emblem" aria-hidden="true">
                   <svg width="76" height="76" viewBox="0 0 100 100">
@@ -2695,12 +2593,10 @@
                   </svg>
                 </div>
 
-                <!-- Embracing Couple SVG -->
                 <svg width="160" height="128" viewBox="0 0 140 120" style="margin: 0 auto 8px; display: block;" aria-hidden="true">
                   <g transform="translate(8, 2) scale(0.95)"><use href="#svg-couple-hug"></use></g>
                 </svg>
 
-                <!-- Proposal Letter -->
                 <div class="proposal-letter-box">
                   <p>Yajaira,</p>
                   <p>
@@ -2729,13 +2625,11 @@
                   <div class="proposed-name">Yajaira Dordines</div>
                 </div>
 
-                <!-- TWO JOYFUL YES BUTTONS ONLY (YELLOW & BLUE) -->
                 <div class="proposal-choices" id="proposalChoices">
                   <button type="button" class="btn-primary proposal-yes-trigger">YES, I WOULD LOVE THAT! 💛</button>
                   <button type="button" class="btn-blue proposal-yes-trigger">YES, FOREVER WITH YOU! 💙</button>
                 </div>
 
-                <!-- YES CELEBRATION + DOWNLOADABLE OFFICIAL FOREVER CERTIFICATE -->
                 <div class="proposal-response-card" id="proposalYesCard" aria-live="polite">
                   <svg width="160" height="125" viewBox="0 0 140 120" style="margin: 0 auto 10px; display: block;" aria-hidden="true">
                     <g transform="translate(8, 2) scale(0.95)"><use href="#svg-couple-hug"></use></g>
@@ -2750,10 +2644,9 @@
                     Yellow and Blue blending into Green—thank you for saying yes to a lifetime of little moments together.
                   </p>
 
-                  <!-- OFFICIAL FOREVER CERTIFICATE (EXPORTABLE TO PDF / PNG / PRINT) -->
                   <div class="certificate-wrapper" id="foreverCertificateExport">
                     <div class="certificate-inner">
-                      <!-- Self-contained Inline Corner Daisies (Guaranteed to render in PNG/PDF) -->
+
                       <svg class="cert-corner-daisy tl" width="40" height="40" viewBox="0 0 100 100" aria-hidden="true">
                         <g fill="#FFFFFF" stroke="#E6D8B5" stroke-width="1.5">
                           <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(0 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(45 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(90 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(135 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(180 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(225 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(270 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(315 50 50)"/>
@@ -2781,7 +2674,6 @@
 
                       <div class="cert-badge-pill">Yellow &bull; Blue &bull; Blended Green</div>
 
-                      <!-- Self-contained Inline Daisy Crest -->
                       <svg class="cert-crest-svg" width="56" height="56" viewBox="0 0 100 100" aria-hidden="true">
                         <g fill="#FFFFFF" stroke="#E4D6B4" stroke-width="1.5">
                           <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(0 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(30 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(60 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(90 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(120 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(150 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(180 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(210 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(240 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(270 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(300 50 50)"/><ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(330 50 50)"/>
@@ -2839,7 +2731,6 @@
                     </div>
                   </div>
 
-                  <!-- Certificate Download & Print Buttons -->
                   <div class="cert-export-row">
                     <button type="button" class="btn-primary" id="downloadCertPdfBtn">
                       <i class="fa-solid fa-file-pdf"></i> Download Certificate (PDF)
@@ -2858,9 +2749,6 @@
         </div>
       </section>
 
-      <!-- ======================================================================
-           7. FINAL SCENE — A LIFETIME OF BLUE AND YELLOW
-           ====================================================================== -->
       <section id="section-finale" class="story-section" aria-labelledby="finale-heading" style="padding-bottom: 84px;">
         <div class="container">
           <div class="finale-panorama reveal" id="finalePanorama">
@@ -2871,7 +2759,6 @@
                 <i class="fa-solid fa-infinity"></i> A Lifetime of Blue and Yellow
               </div>
 
-              <!-- Panoramic Family + Daisy Field + Blended Green Horizon SVG -->
               <div class="finale-art-box">
                 <svg viewBox="0 0 700 265" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="Ray, Yajaira, and their three imagined children in a daisy field under stars">
                   <defs>
@@ -2914,11 +2801,10 @@
         </div>
       </section>
 
-    </div> <!-- End #rest-of-story -->
+    </div>
 
   </main>
 
-  <!-- Secret Golden Daisy Letter Modal -->
   <div id="secretModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="secretModalTitle">
     <div class="modal-sheet">
       <div style="text-align: center; margin-bottom: 16px;">
@@ -2944,12 +2830,9 @@
     </div>
   </div>
 
-  <!-- ========================================================================
-       REUSABLE INLINE SVG CHARACTER & DAISY DEFINITIONS
-       ======================================================================== -->
   <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
     <defs>
-      <!-- Standard White & Sunshine Yellow Daisy -->
+
       <g id="svg-daisy">
         <g fill="#FFFFFF" stroke="#E9DFC5" stroke-width="1.4">
           <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(0 50 50)"/>
@@ -2969,7 +2852,6 @@
         <circle cx="46" cy="46" r="4" fill="#FFF7D1" opacity="0.85"/>
       </g>
 
-      <!-- Special Golden Daisy -->
       <g id="svg-golden-daisy">
         <g fill="#FFE696" stroke="#D8A733" stroke-width="1.5">
           <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(0 50 50)"/>
@@ -2988,14 +2870,12 @@
         <circle cx="50" cy="50" r="16" fill="#F4C95D" stroke="#FFFFFF" stroke-width="2"/>
       </g>
 
-      <!-- Consistent Character: Blue Man (Ray) -->
       <g id="svg-man-blue">
         <circle cx="36" cy="28" r="18" fill="#A9D6F5" stroke="#245A91" stroke-width="1.6"/>
         <path d="M18 24 C20 10, 52 10, 54 24 C46 18, 26 18, 18 24 Z" fill="#1B426B"/>
         <path d="M16 54 C18 46, 54 46, 56 54 L60 148 L12 148 Z" fill="#245A91" stroke="#A9D6F5" stroke-width="1.5"/>
       </g>
 
-      <!-- Consistent Character: Yellow Woman (Yajaira — Long Flowing Golden Hair + Daisy Hairpin) -->
       <g id="svg-woman-yellow">
         <path d="M14 34 C12 10, 64 10, 62 34 C66 64, 65 96, 56 116 L20 116 C11 96, 10 64, 14 34 Z" fill="#D49B2A"/>
         <circle cx="38" cy="30" r="17" fill="#FFF3C4" stroke="#E2B648" stroke-width="1.5"/>
@@ -3004,32 +2884,29 @@
         <path d="M20 52 C24 46, 52 46, 56 52 L66 144 L10 144 Z" fill="#FFD966" stroke="#FFFDF5" stroke-width="1.6"/>
       </g>
 
-      <!-- Consistent Character: Embracing Couple (Ray + Long-Haired Yajaira + Green Unity Glow) -->
       <g id="svg-couple-hug">
         <ellipse cx="62" cy="84" rx="54" ry="52" fill="#A8C686" opacity="0.34"/>
-        <!-- Ray (Blue Man) -->
+
         <circle cx="42" cy="32" r="18" fill="#A9D6F5" stroke="#245A91" stroke-width="1.5"/>
         <path d="M24 28 C26 14, 58 14, 60 28 C52 22, 32 22, 24 28 Z" fill="#1B426B"/>
         <path d="M20 58 C24 48, 56 48, 60 60 L60 154 L16 154 Z" fill="#245A91" stroke="#A9D6F5" stroke-width="1.4"/>
-        <!-- Yajaira (Yellow Woman With Long Flowing Hair Leaning Gently Against Ray) -->
+
         <path d="M56 38 C58 14, 102 18, 104 44 C108 72, 106 100, 96 120 L62 116 C54 96, 54 66, 56 38 Z" fill="#D49B2A"/>
         <circle cx="76" cy="40" r="16.5" fill="#FFF3C4" stroke="#E2B648" stroke-width="1.4"/>
         <path d="M60 36 C64 24, 88 24, 92 38 C85 31, 68 31, 60 36 Z" fill="#D49B2A"/>
         <g transform="translate(81, 25) scale(0.17)"><use href="#svg-daisy"></use></g>
         <path d="M58 62 C64 52, 90 54, 96 64 L106 154 L54 154 Z" fill="#FFD966" stroke="#FFFDF5" stroke-width="1.5"/>
-        <!-- Embracing Arms -->
+
         <path d="M52 64 Q72 68 84 78" stroke="#A9D6F5" stroke-width="6" stroke-linecap="round" fill="none"/>
         <path d="M64 82 Q48 86 34 82" stroke="#FFD966" stroke-width="5.5" stroke-linecap="round" fill="none"/>
       </g>
 
-      <!-- Oldest Son: Rayne Yohan (Neat Short Boy Hair) -->
       <g id="svg-son-rayne">
         <path d="M18 28 C18 12, 50 12, 50 28 C44 21, 24 21, 18 28 Z" fill="#1B426B"/>
         <circle cx="34" cy="30" r="14" fill="#A9D6F5" stroke="#245A91" stroke-width="1.3"/>
         <rect x="19" y="48" width="30" height="72" rx="11" fill="#3570AC"/>
       </g>
 
-      <!-- Middle Daughter: Raya Yvette (Cute Twin Pigtails + Golden Hair Bows) -->
       <g id="svg-daughter-raya">
         <ellipse cx="14" cy="38" rx="9" ry="15" transform="rotate(14 14 38)" fill="#C98F24"/>
         <ellipse cx="58" cy="38" rx="9" ry="15" transform="rotate(-14 58 38)" fill="#C98F24"/>
@@ -3040,7 +2917,6 @@
         <path d="M23 47 L49 47 L56 116 L16 116 Z" fill="#A8C686" stroke="#FFFFFF" stroke-width="1.2"/>
       </g>
 
-      <!-- Youngest Daughter: Rayleigh Yaji (Cute Bob + Top Ponytail + Tiny Daisy Hairpin) -->
       <g id="svg-daughter-rayleigh">
         <circle cx="36" cy="11" r="7.5" fill="#C98F24"/>
         <path d="M20 30 C20 14, 52 14, 52 30 C54 44, 52 54, 46 58 L26 58 C20 54, 18 44, 20 30 Z" fill="#C98F24"/>
@@ -3053,10 +2929,7 @@
   </svg>
 
   <script>
-    /* ==========================================================================
-       1. EDITABLE PERSONALIZATION CONFIGURATION
-       Edit names, personal memories, secret message, and your single MP3 here.
-       ========================================================================== */
+
     const CONFIG = {
       herName: "Yajaira",
       yourName: "Ray",
@@ -3067,7 +2940,6 @@
       defaultVolume: 0.45
     };
 
-    // 30 Unique, Meaningful Daisy Appreciation Messages
     const DAISY_30_MESSAGES = [
       "1. You finished your exam with grace—I'm so proud of how hard you tried.",
       "2. Your smile has a gentle way of chasing away even my heaviest days.",
@@ -3119,9 +2991,6 @@
       { title: "Walking Through a Field of Daisies", text: "Five hearts walking together into a bright, blended green future." }
     ];
 
-    /* ==========================================================================
-       2. PERSONALIZATION & TOAST HELPERS
-       ========================================================================== */
     let toastTimer = null;
 
     function applyPersonalization() {
@@ -3148,9 +3017,6 @@
       toastTimer = setTimeout(() => el.classList.remove("show"), 2900);
     }
 
-    /* ==========================================================================
-       3. ALWAYS-ON AUTOPLAY MUSIC CONTROLLER (NO CONTROLS, LOOPED & UNMUTED)
-       ========================================================================== */
     const MusicController = (() => {
       const audio = document.getElementById("bgAudio");
       const targetVol = typeof CONFIG.defaultVolume === "number" ? CONFIG.defaultVolume : 0.45;
@@ -3193,7 +3059,6 @@
           p.then(() => {
             fadeTo(targetVol, 800);
           }).catch(() => {
-            // Browser blocked autoplay before user gesture; unlocks automatically on first tap/click.
             audio.volume = targetVol;
           });
         }
@@ -3202,9 +3067,6 @@
       return { play };
     })();
 
-    /* ==========================================================================
-       4. AMBIENT CANVAS (YELLOW & BLUE SPARKLES, DAISY PETALS & MULTI-WAVE SHOWERS)
-       ========================================================================== */
     const AmbientCanvas = (() => {
       const canvas = document.getElementById("ambient-canvas");
       const ctx = canvas.getContext("2d");
@@ -3402,9 +3264,6 @@
       return { spawnBurst, spawnPetalShower };
     })();
 
-    /* ==========================================================================
-       5. REUSABLE CLICKABLE BLUE & YELLOW FIREWORKS ENGINE
-       ========================================================================== */
     function createInteractiveFireworks(canvasId, hostId, allowClick = true) {
       const canvas = document.getElementById(canvasId);
       const host = document.getElementById(hostId);
@@ -3534,9 +3393,6 @@
       };
     }
 
-    /* ==========================================================================
-       6. PAGE 3 ANIMATED YELLOW + BLUE -> GREEN PAINT WAVE BANNER
-       ========================================================================== */
     const Page3WaveCanvas = (() => {
       const canvas = document.getElementById("page3-blend-canvas");
       if (!canvas) return { resize() {} };
@@ -3589,9 +3445,6 @@
       return { resize };
     })();
 
-    /* ==========================================================================
-       7. CATCH A LITTLE HAPPINESS MINI-GAME
-       ========================================================================== */
     const CatchGame = (() => {
       const wrap = document.getElementById("gameCanvasWrap");
       const canvas = document.getElementById("catch-game-canvas");
@@ -3728,13 +3581,9 @@
       };
     })();
 
-    /* ==========================================================================
-       8. MAIN INITIALIZATION & INTERACTION WIRING
-       ========================================================================== */
     window.addEventListener("DOMContentLoaded", () => {
       applyPersonalization();
 
-      // Always-on unmuted autoplay background music (unlocks on first interaction if needed)
       MusicController.play();
       const unlockEvents = ["pointerdown", "click", "keydown", "touchstart"];
       const handleFirstInteraction = () => {
@@ -3743,13 +3592,11 @@
       };
       unlockEvents.forEach(evt => document.addEventListener(evt, handleFirstInteraction, { passive: true }));
 
-      // Interactive Blue & Yellow Fireworks Instances
       const coupleFW = createInteractiveFireworks("couple-fw-canvas", "coupleFwHost", true);
       const familyFW = createInteractiveFireworks("family-fw-canvas", "familyFwHost", true);
       const proposalFW = createInteractiveFireworks("proposal-canvas", "proposalStage", false);
       const finaleFW = createInteractiveFireworks("finale-canvas", "finalePanorama", false);
 
-      // 1. OPENING GIFT FLOW
       const openingSec = document.getElementById("section-opening");
       const mainBook = document.getElementById("main-storybook");
       const giftTrigger = document.getElementById("giftBoxTrigger");
@@ -3785,7 +3632,6 @@
         }
       });
 
-      // 2. SIX-PAGE LETTER NAVIGATION (SEQUENTIAL ONLY — READING PAGE 6 UNLOCKS THE REST)
       let currentPage = 1;
       const totalPages = 6;
       let restUnlocked = false;
@@ -3843,7 +3689,6 @@
       prevBtn.addEventListener("click", () => showPage(currentPage - 1));
       nextBtn.addEventListener("click", () => showPage(currentPage + 1));
 
-      // 3. SIX COUPLE SCENES
       const couplePills = document.querySelectorAll("#coupleScenePills .scene-pill-btn");
       const coupleViews = document.querySelectorAll(".couple-scene-item");
       const coupleTitle = document.getElementById("coupleCaptionTitle");
@@ -3860,7 +3705,6 @@
         });
       });
 
-      // 4. SIX FAMILY MOMENTS
       const familyPills = document.querySelectorAll("#familyMomentPills .scene-pill-btn");
       const familyViews = document.querySelectorAll(".family-moment-view");
       const familyTitle = document.getElementById("familyCaptionTitle");
@@ -3877,7 +3721,6 @@
         });
       });
 
-      // 5. OUR DAISY GARDEN (3 TABS + 30 DAISIES WITH MASSIVE ALL-30 BLOOM CELEBRATION)
       const pgTabs = document.querySelectorAll(".playground-tab");
       const pgPanels = document.querySelectorAll(".playground-panel");
       pgTabs.forEach(tab => {
@@ -3942,7 +3785,6 @@
         showToast("A shower of daisies just for you! 🌼");
       });
 
-      // Secret Golden Daisy Modal
       const secretModal = document.getElementById("secretModal");
       document.getElementById("goldenDaisyBtn").addEventListener("click", () => {
         secretModal.classList.add("open");
@@ -3965,11 +3807,9 @@
         }
       });
 
-      // Catch Happiness Mini-Game Buttons
       document.getElementById("startCatchGameBtn").addEventListener("click", () => CatchGame.start());
       document.getElementById("replayCatchGameBtn").addEventListener("click", () => CatchGame.start());
 
-      // 6. FINAL PROPOSAL FLOW (GLOWING DAISY + BOTH YES BUTTONS + CERTIFICATE)
       const propTriggerWrap = document.getElementById("proposalTriggerWrap");
       const propFlow = document.getElementById("proposalRevealFlow");
       const propChoices = document.getElementById("proposalChoices");
@@ -4013,7 +3853,6 @@
         });
       });
 
-      // Desktop-Quality Certificate Renderer (Identical Wide Diploma Output on Mobile & Desktop)
       async function renderDesktopCertificateCanvas() {
         if (document.fonts && document.fonts.ready) {
           await document.fonts.ready;
@@ -4027,7 +3866,6 @@
         sandbox.appendChild(clone);
         document.body.appendChild(sandbox);
 
-        // Allow layout and webfont painting in the fixed 820px desktop sandbox
         await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
         const captureHeight = Math.ceil(clone.scrollHeight);
 
@@ -4048,7 +3886,6 @@
         }
       }
 
-      // Certificate Downloads (PDF, PNG, Print)
       document.getElementById("downloadCertPngBtn").addEventListener("click", async () => {
         try {
           showToast("Preparing your Forever Certificate PNG...");
@@ -4097,7 +3934,6 @@
 
       document.getElementById("printCertBtn").addEventListener("click", () => window.print());
 
-      // 7. REPLAY OUR STORY
       document.getElementById("replayAllBtn").addEventListener("click", () => {
         opened = false;
         restUnlocked = false;
@@ -4116,7 +3952,6 @@
         showToast("Replaying A Forever Kind of Love 🌼");
       });
 
-      // 8. SCROLL-REVEAL OBSERVER
       function setupObservers() {
         const revealEls = document.querySelectorAll(".reveal");
         const obs = new IntersectionObserver(entries => {
