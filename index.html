@@ -1,0 +1,3648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For my Yajaira 🌼💛🤍</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+
+  <style>
+
+    :root {
+      --yellow-soft: #FFD966;
+      --yellow-gold: #F4C95D;
+      --yellow-deep: #C89B2E;
+      --blue-deep: #245A91;
+      --blue-mid: #3A78B8;
+      --blue-sky: #A9D6F5;
+      --green-blend: #A8C686;
+      --green-deep: #5B7E43;
+      --pure-white: #FFFFFF;
+      --warm-cream: #FFFDF5;
+      --paper-line: #EFE6CF;
+      --text-dark: #2D3540;
+      --text-muted: #5F6B7A;
+      --shadow-soft: 0 12px 34px rgba(36, 90, 145, 0.11);
+      --shadow-card: 0 20px 48px rgba(36, 90, 145, 0.13);
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-hand: 'Caveat', cursive;
+      --font-sans: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text-dark);
+      background-color: var(--warm-cream);
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(255, 217, 102, 0.28) 0%, transparent 44%),
+        radial-gradient(circle at 88% 18%, rgba(169, 214, 245, 0.34) 0%, transparent 46%),
+        radial-gradient(circle at 50% 62%, rgba(168, 198, 134, 0.22) 0%, transparent 52%),
+        linear-gradient(180deg, #FFFFFF 0%, #FFFDF5 52%, #F3F8F0 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+
+    #ambient-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .container {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .serif-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.24;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--pure-white);
+      border: 1px solid rgba(36, 90, 145, 0.24);
+      color: var(--blue-deep);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 14px;
+      box-shadow: 0 4px 14px rgba(36, 90, 145, 0.08);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-heading {
+      font-size: clamp(1.75rem, 4.2vw, 2.55rem);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-blue,
+    .btn-green {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 13px 26px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      transition: transform 0.24s ease, box-shadow 0.24s ease, background 0.24s ease;
+      text-decoration: none;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #FFE696 0%, #FFD966 55%, #F4C95D 100%);
+      color: var(--text-dark);
+      border: 1.5px solid #DFB140;
+      box-shadow: 0 8px 22px rgba(244, 201, 93, 0.42);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(244, 201, 93, 0.6);
+    }
+
+    .btn-blue {
+      background: linear-gradient(135deg, #3A78B8 0%, #245A91 100%);
+      color: var(--pure-white);
+      border: 1.5px solid #1C4978;
+      box-shadow: 0 8px 22px rgba(36, 90, 145, 0.34);
+    }
+
+    .btn-blue:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(36, 90, 145, 0.5);
+    }
+
+    .btn-green {
+      background: linear-gradient(135deg, #BCD89C 0%, #A8C686 100%);
+      color: #1F3518;
+      border: 1.5px solid #88A963;
+      box-shadow: 0 8px 22px rgba(168, 198, 134, 0.42);
+    }
+
+    .btn-green:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(168, 198, 134, 0.56);
+    }
+
+    .btn-secondary {
+      background: var(--pure-white);
+      color: var(--text-dark);
+      border: 1.5px solid rgba(36, 90, 145, 0.28);
+      box-shadow: 0 4px 14px rgba(36, 90, 145, 0.08);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: #F4F9FD;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .corner-daisy {
+      position: absolute;
+      width: 52px;
+      height: 52px;
+      pointer-events: none;
+      opacity: 0.92;
+    }
+
+    .corner-daisy.tl { top: 14px; left: 14px; }
+    .corner-daisy.tr { top: 14px; right: 14px; }
+    .corner-daisy.bl { bottom: 14px; left: 14px; }
+    .corner-daisy.br { bottom: 14px; right: 14px; }
+
+    .daisy-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 46px auto 0;
+      opacity: 0.9;
+    }
+
+    .daisy-divider::before,
+    .daisy-divider::after {
+      content: "";
+      height: 2px;
+      width: 82px;
+      background: linear-gradient(90deg, transparent, var(--yellow-gold), var(--green-blend), var(--blue-sky), transparent);
+      border-radius: 2px;
+    }
+
+    #main-storybook {
+      display: none;
+      opacity: 0;
+      transition: opacity 0.85s ease;
+    }
+
+    #main-storybook.unlocked {
+      display: block;
+    }
+
+    #main-storybook.visible {
+      opacity: 1;
+    }
+
+    .story-section {
+      padding: 78px 0;
+      position: relative;
+    }
+
+    .core-quote-banner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 30px;
+      border-radius: var(--radius-lg);
+      text-align: center;
+      background: linear-gradient(125deg, rgba(255, 217, 102, 0.24) 0%, rgba(168, 198, 134, 0.24) 50%, rgba(169, 214, 245, 0.28) 100%);
+      border: 1.5px solid rgba(168, 198, 134, 0.55);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .core-quote-banner p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.12rem, 2.5vw, 1.42rem);
+      color: var(--text-dark);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(0.95); opacity: 0.7; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes cloudDrift {
+      0% { transform: translateX(-18px); }
+      50% { transform: translateX(22px); }
+      100% { transform: translateX(-18px); }
+    }
+
+    @keyframes sunRayPulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 0.85; transform: scale(1.08); }
+    }
+
+    @keyframes petalFallBanner {
+      0% { transform: translateY(-18px) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.85; }
+      100% { transform: translateY(210px) translateX(28px) rotate(190deg); opacity: 0; }
+    }
+
+    @keyframes moteFloat {
+      0%, 100% { transform: translateY(0) scale(0.85); opacity: 0.45; }
+      50% { transform: translateY(-14px) scale(1.25); opacity: 1; }
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes shootingStar {
+      0% { transform: translate(0, 0); opacity: 0; }
+      8% { opacity: 1; }
+      25% { transform: translate(-180px, 72px); opacity: 0; }
+      100% { transform: translate(-180px, 72px); opacity: 0; }
+    }
+
+    @keyframes daisySway {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(4deg); }
+    }
+
+    @keyframes orbitPulse {
+      0%, 100% { opacity: 0.35; transform: scale(0.96); }
+      50% { opacity: 0.78; transform: scale(1.06); }
+    }
+
+    .anim-cloud { animation: cloudDrift 12s ease-in-out infinite; }
+    .anim-cloud-slow { animation: cloudDrift 18s ease-in-out infinite reverse; }
+    .anim-sun { transform-origin: center; animation: sunRayPulse 4.5s ease-in-out infinite; }
+    .anim-petal-1 { animation: petalFallBanner 6.5s linear infinite; }
+    .anim-petal-2 { animation: petalFallBanner 8.2s linear 1.8s infinite; }
+    .anim-petal-3 { animation: petalFallBanner 7.4s linear 3.4s infinite; }
+    .anim-mote { animation: moteFloat 4.2s ease-in-out infinite; }
+    .anim-mote-2 { animation: moteFloat 5.4s ease-in-out 1.2s infinite; }
+    .anim-star { animation: starTwinkle 2.8s ease-in-out infinite; }
+    .anim-star-2 { animation: starTwinkle 3.8s ease-in-out 1.3s infinite; }
+    .anim-shoot { animation: shootingStar 5.5s ease-in-out infinite; }
+    .anim-sway { transform-origin: bottom center; animation: daisySway 4.2s ease-in-out infinite; }
+    .anim-sway-alt { transform-origin: bottom center; animation: daisySway 5.2s ease-in-out 1.1s infinite; }
+    .anim-orbit { transform-origin: center; animation: orbitPulse 4.6s ease-in-out infinite; }
+
+    #section-opening {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 18px 54px;
+      position: relative;
+      z-index: 6;
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+
+    #section-opening.closing {
+      opacity: 0;
+      transform: scale(0.97) translateY(-16px);
+    }
+
+    #section-opening.hidden {
+      display: none;
+    }
+
+    .opening-card {
+      position: relative;
+      width: 100%;
+      max-width: 780px;
+      background: rgba(255, 255, 255, 0.94);
+      border: 2px solid transparent;
+      background-clip: padding-box;
+      border-radius: var(--radius-lg);
+      padding: 54px 36px 46px;
+      text-align: center;
+      box-shadow: var(--shadow-card), 0 0 46px rgba(168, 198, 134, 0.24);
+      overflow: hidden;
+    }
+
+    .opening-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-lg);
+      padding: 2px;
+      background: linear-gradient(135deg, var(--yellow-soft), var(--green-blend), var(--blue-sky), var(--blue-deep));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .opening-title {
+      font-size: clamp(1.9rem, 4.8vw, 2.8rem);
+      margin-bottom: 14px;
+      background: linear-gradient(120deg, var(--blue-deep) 0%, #3F7A62 55%, var(--yellow-deep) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .opening-message {
+      font-size: 1.03rem;
+      color: var(--text-dark);
+      max-width: 610px;
+      margin: 0 auto 24px;
+    }
+
+    .gift-stage {
+      position: relative;
+      width: 220px;
+      height: 196px;
+      margin: 12px auto 22px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+
+    .gift-stage:hover {
+      transform: scale(1.05);
+    }
+
+    .gift-aura {
+      position: absolute;
+      width: 190px;
+      height: 190px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 217, 102, 0.48) 0%, rgba(168, 198, 134, 0.34) 45%, rgba(169, 214, 245, 0.36) 72%, transparent 80%);
+      animation: pulseGlow 3.2s ease-in-out infinite;
+    }
+
+    .gift-svg {
+      position: relative;
+      width: 186px;
+      height: 186px;
+      filter: drop-shadow(0 14px 22px rgba(36, 90, 145, 0.22));
+      animation: floatGentle 4s ease-in-out infinite;
+    }
+
+    .gift-lid {
+      transform-origin: 95px 68px;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+    }
+
+    .gift-stage.opening .gift-svg { animation: none; }
+    .gift-stage.opening .gift-lid {
+      transform: translateY(-54px) rotate(-18deg);
+      opacity: 0;
+    }
+
+    .mini-envelope-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--warm-cream);
+      border: 1.5px solid var(--yellow-gold);
+      color: var(--text-dark);
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      animation: floatGentle 3.2s ease-in-out infinite;
+    }
+
+    .opening-daisies-row {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .grow-daisy {
+      transform-origin: bottom center;
+      animation: growIn 1.1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      opacity: 0;
+    }
+
+    .grow-daisy:nth-child(1) { animation-delay: 0.15s; }
+    .grow-daisy:nth-child(2) { animation-delay: 0.35s; }
+    .grow-daisy:nth-child(3) { animation-delay: 0.55s; }
+    .grow-daisy:nth-child(4) { animation-delay: 0.75s; }
+    .grow-daisy:nth-child(5) { animation-delay: 0.95s; }
+
+    @keyframes growIn {
+      from { transform: scaleY(0.1) translateY(20px); opacity: 0; }
+      to { transform: scaleY(1) translateY(0); opacity: 1; }
+    }
+
+    .letter-progress-wrap {
+      max-width: 520px;
+      margin: 0 auto 22px;
+      text-align: center;
+    }
+
+    .letter-progress-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(36, 90, 145, 0.12);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .letter-progress-fill {
+      height: 100%;
+      width: 16.66%;
+      background: linear-gradient(90deg, #FFD966 0%, #A8C686 55%, #245A91 100%);
+      border-radius: var(--radius-pill);
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .letter-progress-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+    }
+
+    .rest-of-story {
+      display: none;
+      opacity: 0;
+      transition: opacity 0.85s ease;
+    }
+
+    .rest-of-story.unlocked {
+      display: block;
+    }
+
+    .rest-of-story.visible {
+      opacity: 1;
+    }
+
+    .story-unlock-hint {
+      max-width: 840px;
+      margin: 20px auto 0;
+      text-align: center;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 13px 20px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px dashed rgba(36, 90, 145, 0.32);
+      transition: all 0.4s ease;
+    }
+
+    .story-unlock-hint.unlocked {
+      background: linear-gradient(135deg, #FFF7D4 0%, #EBF5E0 55%, #E4F2FC 100%);
+      border-style: solid;
+      border-color: var(--green-blend);
+      color: var(--text-dark);
+      box-shadow: 0 8px 22px rgba(168, 198, 134, 0.32);
+      cursor: pointer;
+    }
+
+    .storybook-shell {
+      position: relative;
+      max-width: 840px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1.5px solid rgba(36, 90, 145, 0.24);
+      background: var(--pure-white);
+      box-shadow: var(--shadow-card);
+    }
+
+    .letter-page-view {
+      display: none;
+      animation: pageTurn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .letter-page-view.active-page {
+      display: block;
+    }
+
+    @keyframes pageTurn {
+      from { opacity: 0; transform: translateX(18px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .page-visual-banner {
+      position: relative;
+      width: 100%;
+      height: 218px;
+      overflow: hidden;
+      border-bottom: 1.5px solid rgba(244, 201, 93, 0.45);
+    }
+
+    .page-visual-banner svg,
+    .page-visual-banner canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .page-banner-label {
+      position: absolute;
+      bottom: 12px;
+      left: 16px;
+      background: rgba(255, 253, 245, 0.92);
+      color: var(--blue-deep);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(36, 90, 145, 0.22);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .stationery-body {
+      position: relative;
+      padding: 38px 46px 34px;
+      background-color: var(--warm-cream);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 34px,
+        var(--paper-line) 35px
+      );
+    }
+
+    .letter-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 3.4vw, 2rem);
+      color: var(--blue-deep);
+      margin-bottom: 18px;
+    }
+
+    .handwritten {
+      font-family: var(--font-hand);
+      font-size: clamp(1.34rem, 2.4vw, 1.58rem);
+      line-height: 1.62;
+      color: var(--text-dark);
+    }
+
+    .handwritten p {
+      margin-bottom: 17px;
+    }
+
+    .quote-callout {
+      margin: 22px 0;
+      padding: 18px 22px;
+      border-left: 4px solid var(--green-blend);
+      border-radius: 0 14px 14px 0;
+      background: linear-gradient(90deg, rgba(255, 217, 102, 0.22), rgba(168, 198, 134, 0.16), rgba(169, 214, 245, 0.16));
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.04rem;
+      color: var(--text-dark);
+    }
+
+    .letter-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 26px;
+      background: var(--pure-white);
+      border-top: 1px solid rgba(36, 90, 145, 0.14);
+      flex-wrap: wrap;
+    }
+
+    .page-indicator {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+    }
+
+    .scene-selector-pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .scene-pill-btn {
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(36, 90, 145, 0.22);
+      background: var(--pure-white);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.24s ease;
+    }
+
+    .scene-pill-btn.active {
+      background: linear-gradient(135deg, #FFD966 0%, #A8C686 52%, #A9D6F5 100%);
+      color: var(--text-dark);
+      border-color: var(--green-blend);
+      box-shadow: 0 6px 16px rgba(168, 198, 134, 0.35);
+    }
+
+    .couple-stage {
+      position: relative;
+      width: 100%;
+      max-width: 880px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid rgba(168, 198, 134, 0.65);
+      box-shadow: var(--shadow-card);
+      background: var(--pure-white);
+    }
+
+    .couple-viewport {
+      position: relative;
+      width: 100%;
+      height: 390px;
+      overflow: hidden;
+    }
+
+    .couple-scene-item {
+      display: none;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      animation: fadeUp 0.55s ease;
+    }
+
+    .couple-scene-item.active {
+      display: block;
+    }
+
+    .couple-scene-item > svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .fw-interactive-host {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, #0B1930 0%, #163056 58%, #244775 100%);
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .fw-interactive-host canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 1;
+    }
+
+    .fw-overlay-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .fw-tap-badge {
+      position: absolute;
+      bottom: 12px;
+      right: 14px;
+      z-index: 4;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #FFFDF5;
+      background: rgba(11, 25, 48, 0.62);
+      border: 1px solid rgba(255, 217, 102, 0.45);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      pointer-events: none;
+    }
+
+    .couple-caption-bar {
+      padding: 20px 26px;
+      background: var(--warm-cream);
+      border-top: 1px solid rgba(244, 201, 93, 0.45);
+      text-align: center;
+    }
+
+    .couple-caption-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--blue-deep);
+      margin-bottom: 4px;
+    }
+
+    .couple-caption-text {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .family-badges {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .family-member-card {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1.5px solid rgba(36, 90, 145, 0.2);
+      border-radius: var(--radius-md);
+      padding: 16px 10px 14px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .family-member-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 28px rgba(36, 90, 145, 0.16);
+    }
+
+    .member-avatar {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--pure-white);
+      box-shadow: 0 6px 14px rgba(36, 90, 145, 0.16);
+      overflow: hidden;
+    }
+
+    .member-name {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .member-role {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .family-stage {
+      position: relative;
+      width: 100%;
+      max-width: 880px;
+      margin: 0 auto 28px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid rgba(244, 201, 93, 0.65);
+      box-shadow: var(--shadow-card);
+      background: var(--pure-white);
+    }
+
+    .family-viewport {
+      position: relative;
+      width: 100%;
+      height: 390px;
+      overflow: hidden;
+    }
+
+    .family-moment-view {
+      display: none;
+      width: 100%;
+      height: 100%;
+      position: relative;
+      animation: fadeUp 0.55s ease;
+    }
+
+    .family-moment-view.active {
+      display: block;
+    }
+
+    .family-moment-view > svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .family-letter-card {
+      position: relative;
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--warm-cream);
+      border: 1.5px solid rgba(168, 198, 134, 0.65);
+      border-radius: var(--radius-md);
+      padding: 32px 34px;
+      box-shadow: var(--shadow-soft);
+      text-align: center;
+    }
+
+    .playground-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .playground-tab {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(36, 90, 145, 0.24);
+      background: var(--pure-white);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .playground-tab.active {
+      background: linear-gradient(135deg, #FFD966 0%, #A8C686 100%);
+      color: var(--text-dark);
+      border-color: #88A963;
+      box-shadow: 0 6px 18px rgba(168, 198, 134, 0.35);
+    }
+
+    .playground-panel {
+      display: none;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid rgba(168, 198, 134, 0.55);
+      border-radius: var(--radius-lg);
+      padding: 34px 26px;
+      box-shadow: var(--shadow-card);
+      text-align: center;
+    }
+
+    .playground-panel.active {
+      display: block;
+      animation: fadeUp 0.45s ease;
+    }
+
+    .daisy-garden-toolbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .daisy-counter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--warm-cream);
+      border: 1.5px solid var(--yellow-gold);
+      border-radius: var(--radius-pill);
+      padding: 7px 16px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--yellow-deep);
+      transition: all 0.35s ease;
+    }
+
+    .daisy-counter-pill.complete {
+      background: linear-gradient(135deg, #FFF7CC 0%, #E7F4D8 55%, #DFF0FC 100%);
+      border-color: var(--green-blend);
+      color: var(--text-dark);
+      box-shadow: 0 6px 20px rgba(168, 198, 134, 0.42);
+    }
+
+    .daisy-30-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      max-width: 760px;
+      margin: 18px auto 20px;
+    }
+
+    .daisy-tile {
+      position: relative;
+      background: var(--warm-cream);
+      border: 1.5px solid rgba(244, 201, 93, 0.52);
+      border-radius: 14px;
+      padding: 12px 6px 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+
+    .daisy-tile:hover {
+      transform: translateY(-4px) scale(1.04);
+      border-color: var(--yellow-soft);
+      box-shadow: 0 10px 22px rgba(244, 201, 93, 0.34);
+    }
+
+    .daisy-tile.opened {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F1F8E9 100%);
+      border-color: var(--green-blend);
+      box-shadow: 0 6px 16px rgba(168, 198, 134, 0.28);
+    }
+
+    .daisy-tile.just-bloomed::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #FFD966;
+      transform: translate(-50%, -50%) scale(0.2);
+      animation: tileRipple 0.65s ease-out forwards;
+      pointer-events: none;
+    }
+
+    @keyframes tileRipple {
+      0% { transform: translate(-50%, -50%) scale(0.2); opacity: 0.95; }
+      100% { transform: translate(-50%, -50%) scale(6.5); opacity: 0; }
+    }
+
+    .daisy-tile svg {
+      width: 38px;
+      height: 38px;
+      transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .daisy-tile.opened svg {
+      transform: rotate(35deg) scale(1.1);
+    }
+
+    .daisy-tile span {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+    }
+
+    .daisy-30-grid.all-bloomed .daisy-tile {
+      border-color: var(--yellow-gold);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFF7D4 55%, #ECF6E0 100%);
+      box-shadow: 0 10px 24px rgba(244, 201, 93, 0.38);
+      animation: tileCelebrateFloat 2s ease-in-out infinite alternate;
+    }
+
+    .daisy-30-grid.all-bloomed .daisy-tile:nth-child(2n) { animation-delay: 0.2s; }
+    .daisy-30-grid.all-bloomed .daisy-tile:nth-child(3n) { animation-delay: 0.45s; }
+    .daisy-30-grid.all-bloomed .daisy-tile svg {
+      animation: spinSlow 7s linear infinite;
+    }
+
+    @keyframes tileCelebrateFloat {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-6px); }
+    }
+
+    .all30-banner {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      max-width: 660px;
+      margin: 0 auto 18px;
+      padding: 13px 22px;
+      background: linear-gradient(135deg, #FFF7D1 0%, #EBF5E0 52%, #E3F2FD 100%);
+      border: 1.5px solid var(--yellow-gold);
+      border-radius: var(--radius-pill);
+      box-shadow: 0 10px 28px rgba(244, 201, 93, 0.34);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-align: center;
+    }
+
+    .all30-banner.show {
+      display: flex;
+      animation: fadeUp 0.6s ease forwards;
+    }
+
+    .all30-banner svg {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      animation: spinSlow 8s linear infinite;
+    }
+
+    .daisy-note-box {
+      max-width: 660px;
+      margin: 0 auto 20px;
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #FFFDF5 0%, #F4FAF0 100%);
+      border: 1.5px dashed var(--green-blend);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--text-dark);
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .golden-daisy-trigger {
+      position: relative;
+      width: 146px;
+      height: 146px;
+      margin: 18px auto 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 217, 102, 0.58) 0%, rgba(244, 201, 93, 0.14) 70%, transparent 100%);
+      border: 2px solid var(--yellow-gold);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 36px rgba(255, 217, 102, 0.58);
+      transition: transform 0.3s ease;
+    }
+
+    .golden-daisy-trigger:hover {
+      transform: scale(1.09);
+    }
+
+    .golden-daisy-trigger svg {
+      width: 96px;
+      height: 96px;
+      animation: spinSlow 18s linear infinite;
+    }
+
+    .game-canvas-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 560px;
+      height: 340px;
+      margin: 16px auto 0;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 2px solid var(--yellow-gold);
+      background: linear-gradient(180deg, #E8F4FC 0%, #FFFDF5 65%, #DFECCF 100%);
+      touch-action: none;
+    }
+
+    #catch-game-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .game-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 253, 245, 0.94);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      text-align: center;
+      z-index: 4;
+    }
+
+    .game-overlay.hidden { display: none; }
+
+    .proposal-stage {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid rgba(255, 217, 102, 0.65);
+      background: radial-gradient(circle at 50% 25%, #16335B 0%, #0D203B 58%, #071324 100%);
+      color: #FFFDF5;
+      padding: 58px 28px 50px;
+      text-align: center;
+      box-shadow: 0 26px 68px rgba(10, 22, 42, 0.36);
+      min-height: 540px;
+    }
+
+    #proposal-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .proposal-inner {
+      position: relative;
+      z-index: 4;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .proposal-trigger-wrap {
+      padding: 36px 10px;
+    }
+
+    .night-daisy-btn {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 217, 102, 0.5) 0%, transparent 72%);
+      border: 2px solid rgba(255, 217, 102, 0.8);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 22px auto 16px;
+      box-shadow: 0 0 42px rgba(255, 217, 102, 0.55);
+      animation: pulseGlow 2.8s ease-in-out infinite;
+    }
+
+    .night-daisy-btn svg {
+      width: 82px;
+      height: 82px;
+    }
+
+    .proposal-reveal-flow {
+      display: none;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+
+    .proposal-reveal-flow.active { display: block; }
+    .proposal-reveal-flow.visible { opacity: 1; }
+
+    .green-heart-emblem {
+      width: 126px;
+      height: 126px;
+      margin: 0 auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(168, 198, 134, 0.52) 0%, rgba(255, 217, 102, 0.22) 48%, rgba(169, 214, 245, 0.22) 72%, transparent 80%);
+      animation: pulseGlow 3s ease-in-out infinite;
+    }
+
+    .proposal-letter-box {
+      background: rgba(255, 253, 245, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(255, 217, 102, 0.42);
+      border-radius: var(--radius-md);
+      padding: 34px 30px;
+      text-align: left;
+      margin: 22px auto 26px;
+    }
+
+    .proposal-letter-box p {
+      font-family: var(--font-hand);
+      font-size: clamp(1.34rem, 2.5vw, 1.58rem);
+      line-height: 1.58;
+      color: #FFFDF5;
+      margin-bottom: 14px;
+    }
+
+    .proposal-question-display {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5.2vw, 3.1rem);
+      color: var(--yellow-soft);
+      text-shadow: 0 0 28px rgba(255, 217, 102, 0.5);
+      margin: 18px 0 12px;
+    }
+
+    .surname-box {
+      max-width: 560px;
+      margin: 14px auto 26px;
+      padding: 18px 22px;
+      border-radius: var(--radius-md);
+      background: rgba(168, 198, 134, 0.16);
+      border: 1.5px solid rgba(168, 198, 134, 0.55);
+    }
+
+    .proposed-name {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 3.6vw, 2rem);
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      margin-top: 8px;
+    }
+
+    .proposal-choices {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .proposal-response-card {
+      display: none;
+      margin-top: 26px;
+      padding: 32px 24px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 253, 245, 0.12);
+      border: 1.5px solid var(--green-blend);
+      animation: fadeUp 0.65s ease;
+    }
+
+    .proposal-response-card.show { display: block; }
+
+    .certificate-wrapper {
+      background: var(--warm-cream);
+      border: 3px solid var(--yellow-gold);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin: 26px auto 22px;
+      text-align: center;
+      color: var(--text-dark);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28);
+    }
+
+    .certificate-inner {
+      border: 2px double var(--blue-deep);
+      border-radius: 10px;
+      padding: 34px 28px;
+      background:
+        radial-gradient(circle at top left, rgba(255, 217, 102, 0.2), transparent 42%),
+        radial-gradient(circle at bottom right, rgba(169, 214, 245, 0.25), transparent 44%),
+        #FFFFFF;
+    }
+
+    .cert-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.3rem, 3.4vw, 1.85rem);
+      letter-spacing: 0.06em;
+      color: var(--blue-deep);
+      margin-bottom: 6px;
+    }
+
+    .cert-subtitle {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .cert-parties {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      background: linear-gradient(135deg, #FFFDF5 0%, #F2F8EE 52%, #EDF6FC 100%);
+      border: 1px solid rgba(36, 90, 145, 0.22);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+
+    .cert-field-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue-deep);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .cert-field-value {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .cert-vows {
+      list-style: none;
+      text-align: left;
+      max-width: 560px;
+      margin: 14px auto 22px;
+      font-size: 0.92rem;
+      color: var(--text-dark);
+    }
+
+    .cert-vows li {
+      margin-bottom: 7px;
+    }
+
+    .cert-signatures {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      max-width: 480px;
+      margin: 20px auto 16px;
+    }
+
+    .sig-line {
+      font-family: var(--font-hand);
+      font-size: 1.8rem;
+      color: var(--blue-deep);
+      border-bottom: 1.5px solid var(--yellow-gold);
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+    }
+
+    .sig-role {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .cert-export-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .finale-panorama {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid var(--green-blend);
+      background: linear-gradient(180deg, #0D203B 0%, #1F4773 42%, #759F7E 76%, #A8C686 100%);
+      padding: 46px 26px 42px;
+      text-align: center;
+      color: #FFFDF5;
+      box-shadow: 0 24px 60px rgba(18, 42, 68, 0.28);
+    }
+
+    #finale-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .finale-content {
+      position: relative;
+      z-index: 3;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .finale-art-box {
+      width: 100%;
+      max-width: 680px;
+      height: 265px;
+      margin: 0 auto 24px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1.5px solid rgba(255, 217, 102, 0.5);
+      background: rgba(13, 32, 59, 0.35);
+    }
+
+    .finale-art-box svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(16, 30, 52, 0.62);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+
+    .modal-backdrop.open { display: flex; }
+    .modal-backdrop.visible { opacity: 1; }
+
+    .modal-sheet {
+      position: relative;
+      width: 100%;
+      max-width: 640px;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--warm-cream);
+      border: 2px solid var(--yellow-gold);
+      border-radius: var(--radius-lg);
+      padding: 36px 30px 28px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
+      text-align: left;
+    }
+
+    .toast {
+      position: fixed;
+      top: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      background: var(--blue-deep);
+      color: var(--pure-white);
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.84rem;
+      font-weight: 700;
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.35s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 860px) {
+      .family-badges { grid-template-columns: repeat(3, 1fr); }
+      .daisy-30-grid { grid-template-columns: repeat(5, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 14px; }
+      .story-section { padding: 54px 0; }
+      #section-opening { padding: 40px 14px 44px; }
+      .opening-card { padding: 38px 18px 32px; }
+      .corner-daisy { width: 36px; height: 36px; }
+      .stationery-body { padding: 26px 18px 24px; }
+      .page-visual-banner { height: 185px; }
+      .couple-viewport { height: 295px; }
+      .family-badges { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .family-viewport { height: 295px; }
+      .daisy-30-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .playground-tab { width: 100%; }
+      .letter-nav-bar { justify-content: center; padding: 16px; }
+      .letter-nav-bar .btn-secondary,
+      .letter-nav-bar .btn-primary { flex: 1 1 130px; padding: 11px 14px; font-size: 0.88rem; }
+      .page-indicator { width: 100%; text-align: center; order: -1; margin-bottom: 4px; }
+      .proposal-stage { padding: 38px 16px 34px; }
+      .proposal-letter-box { padding: 26px 18px; }
+      .proposal-choices .btn-primary,
+      .proposal-choices .btn-blue { width: 100%; }
+      .cert-parties { grid-template-columns: 1fr; }
+      .cert-signatures { grid-template-columns: 1fr; gap: 18px; }
+      .cert-export-row .btn-primary,
+      .cert-export-row .btn-blue,
+      .cert-export-row .btn-secondary { width: 100%; }
+      .btn-primary, .btn-secondary, .btn-blue, .btn-green {
+        min-height: 46px;
+        padding: 12px 20px;
+        font-size: 0.92rem;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .daisy-30-grid { grid-template-columns: repeat(2, 1fr); }
+      .opening-title { font-size: 1.65rem; }
+      .section-heading { font-size: 1.5rem; }
+      .handwritten { font-size: 1.22rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body { background: #FFFFFF !important; }
+      #ambient-canvas, #section-opening, #section-letters, #section-couple,
+      #section-family, #section-daisy-playground, #section-finale,
+      .proposal-trigger-wrap, .proposal-letter-box, .proposal-question-display,
+      .surname-box, .proposal-choices, .cert-export-row, .toast, #proposal-canvas {
+        display: none !important;
+      }
+      .proposal-stage {
+        background: #FFFFFF !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+      .proposal-response-card {
+        background: #FFFFFF !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+      .certificate-wrapper {
+        box-shadow: none !important;
+        margin: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <audio id="bgAudio" loop autoplay preload="auto"></audio>
+
+  <section id="section-opening" aria-labelledby="opening-heading">
+    <div class="opening-card">
+      <svg class="corner-daisy tl" viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+      <svg class="corner-daisy tr" viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+      <svg class="corner-daisy bl" viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+      <svg class="corner-daisy br" viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+
+      <div class="eyebrow">
+        <i class="fa-solid fa-star"></i> A Post-Exam Surprise For You
+      </div>
+
+      <h1 id="opening-heading" class="serif-title opening-title">
+        You did it, <span class="ph-herName">Yajaira</span>!
+      </h1>
+      <p class="opening-message">
+        Before anything else, I hope you're proud of yourself. I know today may have been tiring, but you made it through. And because you deserve something beautiful after all your hard work, I made something just for you.
+      </p>
+
+      <div class="gift-stage" id="giftBoxTrigger" role="button" tabindex="0" aria-label="Open your little surprise">
+        <div class="gift-aura"></div>
+        <svg class="gift-svg" viewBox="0 0 190 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g class="gift-box-body">
+            <rect x="30" y="76" width="130" height="86" rx="14" fill="#FFFFFF" stroke="#245A91" stroke-width="3"/>
+            <path d="M30 90 C30 82 36 76 44 76 L95 76 L95 162 L44 162 C36 162 30 156 30 148 Z" fill="#FFF7D6"/>
+            <path d="M95 76 L146 76 C154 76 160 82 160 90 L160 148 C160 156 154 162 146 162 L95 162 Z" fill="#E6F3FC"/>
+            <rect x="83" y="76" width="12" height="86" fill="#FFD966"/>
+            <rect x="95" y="76" width="12" height="86" fill="#245A91"/>
+            <g transform="translate(42, 126) scale(0.24)"><use href="#svg-daisy"></use></g>
+            <g transform="translate(122, 126) scale(0.24)"><use href="#svg-daisy"></use></g>
+          </g>
+          <g class="gift-lid">
+            <rect x="22" y="54" width="146" height="24" rx="8" fill="#FFFDF5" stroke="#245A91" stroke-width="3"/>
+            <rect x="83" y="54" width="12" height="24" fill="#FFD966"/>
+            <rect x="95" y="54" width="12" height="24" fill="#245A91"/>
+            <path d="M95 54 C70 22, 40 34, 66 54 Z" fill="#FFD966" stroke="#C89B2E" stroke-width="2"/>
+            <path d="M95 54 C120 22, 150 34, 124 54 Z" fill="#A9D6F5" stroke="#245A91" stroke-width="2"/>
+            <g transform="translate(75, 32) scale(0.4)"><use href="#svg-daisy"></use></g>
+          </g>
+        </svg>
+      </div>
+
+      <div>
+        <span class="mini-envelope-badge">
+          <i class="fa-regular fa-envelope"></i> A Storybook From <span class="ph-yourName">Ray</span>
+        </span>
+      </div>
+
+      <div>
+        <button type="button" class="btn-primary" id="openSurpriseBtn">
+          <i class="fa-solid fa-gift"></i> Open Your Little Surprise
+        </button>
+      </div>
+
+      <div class="opening-daisies-row" aria-hidden="true">
+        <svg class="grow-daisy" width="36" height="36" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+        <svg class="grow-daisy" width="44" height="44" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+        <svg class="grow-daisy" width="52" height="52" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+        <svg class="grow-daisy" width="44" height="44" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+        <svg class="grow-daisy" width="36" height="36" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-storybook">
+
+    <section class="story-section" style="padding-bottom: 24px;">
+      <div class="container">
+        <div class="core-quote-banner reveal">
+          <p>"You are your own beautiful color, I am mine, but together we create something neither of us could create alone."</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-letters" class="story-section" aria-labelledby="letters-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><i class="fa-regular fa-envelope-open"></i> Six Pages From My Heart</div>
+          <h2 id="letters-heading" class="serif-title section-heading">A Storybook Written for You</h2>
+          <p class="section-subtitle">Take your time with every page—each one holds its own animated sky, its own color, and a piece of my heart.</p>
+        </div>
+
+        <div class="letter-progress-wrap reveal" aria-live="polite">
+          <div class="letter-progress-track">
+            <div class="letter-progress-fill" id="letterProgressFill"></div>
+          </div>
+          <span class="letter-progress-label" id="letterProgressLabel">Reading Page 1 of 6</span>
+        </div>
+
+        <div class="storybook-shell reveal">
+
+          <article id="letter-page-1" class="letter-page-view active-page">
+            <div class="page-visual-banner">
+              <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="p1Sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#A9D6F5"/><stop offset="68%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFE89A"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="220" fill="url(#p1Sky)"/>
+                <g class="anim-sun">
+                  <circle cx="750" cy="64" r="68" fill="#FFD966" opacity="0.28"/>
+                  <circle cx="750" cy="64" r="44" fill="#FFD966" opacity="0.62"/>
+                  <circle cx="750" cy="64" r="28" fill="#FFFDF5" opacity="0.9"/>
+                </g>
+                <g class="anim-cloud" fill="#FFFFFF" opacity="0.72">
+                  <ellipse cx="180" cy="64" rx="58" ry="20"/><ellipse cx="220" cy="54" rx="40" ry="18"/>
+                </g>
+                <g class="anim-cloud-slow" fill="#FFFFFF" opacity="0.62">
+                  <ellipse cx="520" cy="48" rx="64" ry="18"/><ellipse cx="565" cy="40" rx="38" ry="15"/>
+                </g>
+                
+                <ellipse class="anim-petal-1" cx="260" cy="0" rx="5" ry="10" fill="#FFFFFF" stroke="#F4C95D"/>
+                <ellipse class="anim-petal-2" cx="480" cy="0" rx="5" ry="9" fill="#FFF7D6" stroke="#F4C95D"/>
+                <ellipse class="anim-petal-3" cx="650" cy="0" rx="4.5" ry="9" fill="#FFFFFF" stroke="#F4C95D"/>
+                <path d="M0 175 Q240 148 480 170 T900 160 L900 220 L0 220 Z" fill="#A8C686" opacity="0.58"/>
+                <g class="anim-sway" transform="translate(80, 148) scale(0.55)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(220, 158) scale(0.45)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway" transform="translate(620, 152) scale(0.52)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(780, 146) scale(0.58)"><use href="#svg-daisy"></use></g>
+              </svg>
+              <span class="page-banner-label">Page 1 of 6 • Golden Sunlight &amp; Soft Blue Sky</span>
+            </div>
+            <div class="stationery-body">
+              <h3 class="letter-title">First, I'm Proud of You</h3>
+              <div class="handwritten">
+                <p>Dearest <span class="ph-herName">Yajaira</span>,</p>
+                <p>
+                  Before anything else, please take a deep breath and let your shoulders drop. You finished your exam today. Whatever went through your mind inside that room—every quiet worry, every late-night review, every moment you pushed yourself to keep going—I want you to know how genuinely proud I am of you.
+                </p>
+                <p>
+                  I know how tiring it feels to study hard and still walk out wondering if you did enough. Even if you feel uncertain about the result right now, I hope you never let a test paper decide how proud you should be of yourself. Your worth will never be measured by numbers, grades, or scores.
+                </p>
+                <p>
+                  What matters most is the heart you brought into it: your determination, your effort, and the courage it takes simply to show up and try your best even when you're exhausted. That alone is something worth celebrating.
+                </p>
+                <p>
+                  So tonight, please let yourself rest. Put the notes away, drink plenty of water, eat something you love, and allow yourself to celebrate this little victory. You earned every bit of peace tonight, <span class="ph-herName">Yajaira</span>—and I'm quietly cheering for you always.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article id="letter-page-2" class="letter-page-view">
+            <div class="page-visual-banner">
+              <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="p2Sun" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#3A78B8"/><stop offset="46%" stop-color="#A9D6F5"/><stop offset="78%" stop-color="#FFE696"/><stop offset="100%" stop-color="#FFD966"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="220" fill="url(#p2Sun)"/>
+                <g class="anim-sun"><circle cx="450" cy="148" r="64" fill="#FFFDF5" opacity="0.72"/></g>
+                <g class="anim-cloud" fill="#A9D6F5" opacity="0.5"><ellipse cx="210" cy="56" rx="72" ry="18"/></g>
+                <g class="anim-cloud-slow" fill="#FFE696" opacity="0.5"><ellipse cx="690" cy="64" rx="68" ry="18"/></g>
+                <g fill="#FFFDF5">
+                  <circle class="anim-mote" cx="280" cy="112" r="3.5"/><circle class="anim-mote-2" cx="410" cy="88" r="4"/>
+                  <circle class="anim-mote" cx="560" cy="102" r="3.5"/><circle class="anim-mote-2" cx="630" cy="126" r="3"/>
+                </g>
+                <path d="M0 168 Q225 142 450 164 T900 156 L900 220 L0 220 Z" fill="#89AC68"/>
+                <g class="anim-sway" transform="translate(65, 146) scale(0.5)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(185, 156) scale(0.42)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway" transform="translate(335, 150) scale(0.48)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(520, 154) scale(0.44)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway" transform="translate(690, 148) scale(0.5)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(805, 154) scale(0.45)"><use href="#svg-daisy"></use></g>
+              </svg>
+              <span class="page-banner-label">Page 2 of 6 • Golden Sunset &amp; Daisy Field</span>
+            </div>
+            <div class="stationery-body">
+              <h3 class="letter-title">If Only You Could See Yourself Through My Eyes</h3>
+              <div class="handwritten">
+                <p>
+                  Sometimes I wish I could hand you a mirror that shows you the way I see you—not just on the days you feel confident, but even on the quiet, messy, ordinary ones when you doubt yourself.
+                </p>
+                <p>
+                  I see the way your smile softens a room before you even say a word. I see your honesty, your playful personality, and all those tiny habits you don't even realize are so endearing—like <span class="ph-herDetail">[YOUR FAVORITE DETAIL ABOUT YAJAIRA]</span>. I still catch myself smiling whenever I think back to <span class="ph-favoriteMemory">[A PERSONAL MEMORY WITH YAJAIRA]</span>.
+                </p>
+                <p>
+                  I admire your kindness—the thoughtful way you care about the people around you—and I admire your quiet strength just as much. Even your little imperfections never make you less; they make you real, warm, and deeply lovable.
+                </p>
+                <p>
+                  You have a gift for turning simple, unremarkable moments into memories worth holding onto. Being around you feels like warm sunshine after a long week, and I hope you never forget how truly special you are.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article id="letter-page-3" class="letter-page-view">
+            <div class="page-visual-banner">
+              <canvas id="page3-blend-canvas" aria-label="Animated yellow and blue paint waves blending into green"></canvas>
+              <span class="page-banner-label">Page 3 of 6 • Yellow &amp; Blue Blending Into Green</span>
+            </div>
+            <div class="stationery-body">
+              <h3 class="letter-title">The Colors We Bring Into Each Other's Lives</h3>
+              <div class="handwritten">
+                <p>
+                  When I think about the two of us, I always picture two distinct colors. You are Yellow—bright, warm, hopeful, full of laughter, kindness, and the kind of light that gently wakes up everything around it. And I am Blue—steady, quiet, loyal, and hoping to be a peaceful, safe sky where you never have to hold everything alone.
+                </p>
+                <p>
+                  We come from our own stories, our own habits, our own perspectives, and our own dreams. And I love that we aren't exact copies of each other. Two different people don't have to erase who they are to fit together—when yellow and blue meet, they create green: a color of growth, harmony, and a fresh beginning.
+                </p>
+                <div class="quote-callout">
+                  "I don't want us to lose the colors that make us who we are. I want us to keep being ourselves, while learning how to create something beautiful together."
+                </div>
+                <p>
+                  I want you to keep shining in your brightest yellow—unapologetically yourself—while I stand beside you in my steady blue, cheering for every version of you as we grow a field of daisies together.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article id="letter-page-4" class="letter-page-view">
+            <div class="page-visual-banner">
+              <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="p4Night" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0B1930"/><stop offset="100%" stop-color="#245A91"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="220" fill="url(#p4Night)"/>
+                <g fill="#FFFDF5">
+                  <circle class="anim-star" cx="120" cy="40" r="1.8"/><circle class="anim-star-2" cx="250" cy="65" r="1.5"/>
+                  <circle class="anim-star" cx="380" cy="30" r="2"/><circle class="anim-star-2" cx="550" cy="52" r="1.6"/>
+                  <circle class="anim-star" cx="690" cy="34" r="2.2"/><circle class="anim-star-2" cx="810" cy="70" r="1.5"/>
+                </g>
+                
+                <g class="anim-shoot">
+                  <line x1="760" y1="24" x2="825" y2="0" stroke="#FFD966" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="760" cy="24" r="2.5" fill="#FFFDF5"/>
+                </g>
+                <circle class="anim-orbit" cx="450" cy="145" r="88" fill="#A8C686" opacity="0.26"/>
+                <circle class="anim-orbit" cx="426" cy="142" r="56" fill="#A9D6F5" opacity="0.22"/>
+                <circle class="anim-orbit" cx="474" cy="142" r="56" fill="#FFD966" opacity="0.22"/>
+                
+                <g transform="translate(382, 82) scale(0.75)"><use href="#svg-man-blue"></use></g>
+                <g transform="translate(462, 86) scale(0.74)"><use href="#svg-woman-yellow"></use></g>
+                <path d="M436 146 Q452 158 470 148" stroke="#A8C686" stroke-width="4" stroke-linecap="round" fill="none"/>
+              </svg>
+              <span class="page-banner-label">Page 4 of 6 • Beneath a Sky Full of Stars</span>
+            </div>
+            <div class="stationery-body">
+              <h3 class="letter-title">If I Could Choose a Thousand Times</h3>
+              <div class="handwritten">
+                <p>
+                  Loving someone on the sunny days is easy. What truly defines love is who you choose to be on the ordinary, quiet, difficult, and uncertain days—when things are tiring and neither of us feels our best.
+                </p>
+                <p>
+                  If I could choose a thousand times, I would choose understanding over winning an argument. I would choose patience over quick assumptions, and honest, gentle communication over cold silence. Because protecting our peace and respecting your heart will always matter more to me than pride.
+                </p>
+                <p>
+                  I want to be someone who supports your dreams wholeheartedly—never holding you back, never asking you to shrink yourself, and always celebrating your growth as an individual while we grow side by side.
+                </p>
+                <p>
+                  More than grand gestures, I want to build something grounded in trust, consistency, and deep respect—a love where you always feel heard, safe, and free to be completely yourself.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article id="letter-page-5" class="letter-page-view">
+            <div class="page-visual-banner">
+              <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="p5Sunset" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#245A91"/><stop offset="48%" stop-color="#A9D6F5"/><stop offset="82%" stop-color="#FFD966"/><stop offset="100%" stop-color="#F4C95D"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="220" fill="url(#p5Sunset)"/>
+                <g class="anim-sun"><circle cx="450" cy="144" r="74" fill="#FFFDF5" opacity="0.58"/></g>
+                <path d="M0 175 Q450 144 900 175 L900 220 L0 220 Z" fill="#6F9456"/>
+                
+                <circle class="anim-mote" cx="195" cy="108" r="3.5" fill="#FFD966"/>
+                <circle class="anim-mote-2" cx="705" cy="96" r="4" fill="#FFD966"/>
+                <text class="anim-mote" x="350" y="64" font-size="16">💛</text>
+                <text class="anim-mote-2" x="530" y="58" font-size="16">💙</text>
+                
+                <g transform="translate(275, 114)">
+                  <g transform="translate(0, 12) scale(0.75)"><use href="#svg-son-rayne"></use></g>
+                  <g transform="translate(88, -24) scale(0.76)"><use href="#svg-couple-hug"></use></g>
+                  <g transform="translate(200, 16) scale(0.72)"><use href="#svg-daughter-raya"></use></g>
+                  <g transform="translate(262, 28) scale(0.64)"><use href="#svg-daughter-rayleigh"></use></g>
+                </g>
+                <g class="anim-sway" transform="translate(70, 152) scale(0.45)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(770, 150) scale(0.45)"><use href="#svg-daisy"></use></g>
+              </svg>
+              <span class="page-banner-label">Page 5 of 6 • Five Hearts, One Warm Sunset</span>
+            </div>
+            <div class="stationery-body">
+              <h3 class="letter-title">The Little Family I Dream About</h3>
+              <div class="handwritten">
+                <div class="quote-callout">
+                  "Sometimes I imagine a little world where our laughter fills the rooms, where small footsteps run through the house, and where love is found in the simplest moments. I don't know exactly what the future holds, but this is one of the beautiful dreams I carry in my heart."
+                </div>
+                <p>
+                  In that gentle daydream of the future, I see a home where everyone feels completely safe and deeply loved. I picture the two of us—Blue and Yellow—embracing in the kitchen while three little voices fill the house with stories: our oldest son, <strong>Rayne Yohan</strong>, our middle daughter, <strong>Raya Yvette</strong>, and our youngest daughter, <strong>Rayleigh Yaji</strong>.
+                </p>
+                <p>
+                  I imagine cozy weekend movie nights on the couch, cheering loudly for every small achievement, supporting each other's big and tiny dreams, and teaching our children kindness, courage, honesty, and respect—not just through lectures, but through the way they watch us love and respect one another.
+                </p>
+                <p>
+                  I dream of being a present, patient, and responsible partner and father—building a peaceful home where laughter comes easily, mistakes are met with grace, and everyone always knows they belong.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article id="letter-page-6" class="letter-page-view">
+            <div class="page-visual-banner">
+              <svg viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="p6Sky" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0B1930"/><stop offset="48%" stop-color="#245A91"/><stop offset="78%" stop-color="#6F9A76"/><stop offset="100%" stop-color="#FFD966"/>
+                  </linearGradient>
+                </defs>
+                <rect width="900" height="220" fill="url(#p6Sky)"/>
+                <g fill="#FFFDF5">
+                  <circle class="anim-star" cx="140" cy="45" r="2"/><circle class="anim-star-2" cx="280" cy="30" r="1.5"/>
+                  <circle class="anim-star" cx="620" cy="36" r="1.8"/><circle class="anim-star-2" cx="760" cy="54" r="2"/>
+                </g>
+                <circle class="anim-orbit" cx="450" cy="138" r="102" fill="#A8C686" opacity="0.34"/>
+                <circle class="anim-orbit" cx="418" cy="138" r="64" fill="#A9D6F5" opacity="0.22"/>
+                <circle class="anim-orbit" cx="482" cy="138" r="64" fill="#FFD966" opacity="0.22"/>
+                <g transform="translate(390, 56) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                <g class="anim-sway" transform="translate(88, 154) scale(0.46)"><use href="#svg-daisy"></use></g>
+                <g class="anim-sway-alt" transform="translate(765, 152) scale(0.46)"><use href="#svg-daisy"></use></g>
+              </svg>
+              <span class="page-banner-label">Page 6 of 6 • A Lifetime of Blue, Yellow &amp; Green</span>
+            </div>
+            <div class="stationery-body">
+              <h3 class="letter-title">A Lifetime Is Made of Little Moments</h3>
+              <div class="handwritten">
+                <p>
+                  People often think a lifetime is measured in big milestones, yet when I picture growing old with you, it's the quiet, everyday moments that touch my heart the most.
+                </p>
+                <p>
+                  It's celebrating every birthday and anniversary with the same excitement as the first, and still holding your hand tightly on the difficult days when words are hard to find. It's laughing over silly inside jokes at midnight, sharing quiet morning coffee, cheering for your ambitions, and making even grocery runs feel like little adventures simply because we're together.
+                </p>
+                <p>
+                  A real lifetime isn't about never making mistakes—it's about learning from them with humility, forgiving gently, understanding deeply, and choosing each other freely every single morning. It's taking an ordinary life and making it quietly extraordinary through steady, sincere love.
+                </p>
+                <div class="quote-callout">
+                  "I cannot promise that every day will be perfect. But I hope that, if life allows us, we can keep learning, growing, laughing, and choosing each other. Not just for the beautiful moments, but for the lifetime of little moments that make everything worthwhile."
+                </div>
+                <p style="text-align: right; margin-top: 20px; font-weight: 700; color: var(--blue-deep);">
+                  Always yours, <span class="ph-yourName">Ray</span> 💙🌼
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <div class="letter-nav-bar">
+            <button type="button" class="btn-secondary" id="prevLetterBtn" disabled>
+              <i class="fa-solid fa-arrow-left"></i> Previous Page
+            </button>
+            <span class="page-indicator" id="letterPageIndicator">Page 1 of 6</span>
+            <button type="button" class="btn-primary" id="nextLetterBtn">
+              Next Page <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="story-unlock-hint reveal" id="storyUnlockHint" aria-live="polite">
+          <i class="fa-solid fa-book-open"></i> Read through all 6 pages using <strong>Next Page</strong> to unlock the rest of your surprise 🌼
+        </div>
+
+        <div class="daisy-divider" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+        </div>
+      </div>
+    </section>
+
+    <div id="rest-of-story" class="rest-of-story">
+
+      <section id="section-couple" class="story-section" aria-labelledby="couple-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="eyebrow"><i class="fa-regular fa-heart"></i> Consistent Storybook Scenes</div>
+            <h2 id="couple-heading" class="serif-title section-heading">Me &amp; You</h2>
+            <p class="section-subtitle">Tap the night sky to launch blue &amp; yellow fireworks, or explore all six scenes of our blended green story.</p>
+          </div>
+
+          <div class="scene-selector-pills reveal" id="coupleScenePills">
+            <button type="button" class="scene-pill-btn active" data-scene="0">1. Clickable Fireworks</button>
+            <button type="button" class="scene-pill-btn" data-scene="1">2. Sunset Hug</button>
+            <button type="button" class="scene-pill-btn" data-scene="2">3. Daisy Field</button>
+            <button type="button" class="scene-pill-btn" data-scene="3">4. Dancing Under Stars</button>
+            <button type="button" class="scene-pill-btn" data-scene="4">5. Under a Tree</button>
+            <button type="button" class="scene-pill-btn" data-scene="5">6. Glowing Horizon</button>
+          </div>
+
+          <div class="couple-stage reveal">
+            <div class="couple-viewport">
+
+              <div class="couple-scene-item active" data-scene="0">
+                <div class="fw-interactive-host" id="coupleFwHost">
+                  <canvas id="couple-fw-canvas" aria-label="Interactive blue and yellow fireworks night sky"></canvas>
+                  <svg class="fw-overlay-svg" viewBox="0 0 900 390" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M0 320 Q450 288 900 320 L900 390 L0 390 Z" fill="#102540"/>
+                    <ellipse cx="450" cy="272" rx="115" ry="92" fill="#A8C686" opacity="0.24"/>
+                    <g transform="translate(384, 162) scale(1.06)"><use href="#svg-couple-hug"></use></g>
+                    <g class="anim-sway" transform="translate(88, 304) scale(0.46)"><use href="#svg-daisy"></use></g>
+                    <g class="anim-sway-alt" transform="translate(760, 302) scale(0.46)"><use href="#svg-daisy"></use></g>
+                  </svg>
+                  <span class="fw-tap-badge"><i class="fa-solid fa-sparkles"></i> Tap anywhere to launch Blue &amp; Yellow fireworks</span>
+                </div>
+              </div>
+
+              <div class="couple-scene-item" data-scene="1">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="sc1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#245A91"/><stop offset="45%" stop-color="#A9D6F5"/><stop offset="82%" stop-color="#FFD966"/><stop offset="100%" stop-color="#F4C95D"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#sc1)"/>
+                  <circle class="anim-sun" cx="450" cy="245" r="105" fill="#FFFDF5" opacity="0.62"/>
+                  <path d="M0 310 Q450 274 900 310 L900 390 L0 390 Z" fill="#6F9456"/>
+                  <g transform="translate(384, 152) scale(1.06)"><use href="#svg-couple-hug"></use></g>
+                  <g class="anim-sway" transform="translate(95, 298) scale(0.5)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(745, 294) scale(0.52)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="couple-scene-item" data-scene="2">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="sc3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="56%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#A8C686"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#sc3)"/>
+                  <path d="M0 296 Q450 264 900 296 L900 390 L0 390 Z" fill="#82A862"/>
+                  <ellipse cx="450" cy="245" rx="125" ry="90" fill="#A8C686" opacity="0.34"/>
+                  <g transform="translate(362, 150)"><use href="#svg-man-blue"></use></g>
+                  <g transform="translate(466, 154)"><use href="#svg-woman-yellow"></use></g>
+                  <path d="M432 238 Q456 254 478 240" stroke="#5B7E43" stroke-width="5" stroke-linecap="round" fill="none"/>
+                  <g class="anim-sway" transform="translate(80, 290) scale(0.5)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(215, 306) scale(0.45)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway" transform="translate(640, 304) scale(0.46)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(770, 288) scale(0.52)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="couple-scene-item" data-scene="3">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="sc4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0B1930"/><stop offset="100%" stop-color="#1E4775"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#sc4)"/>
+                  <g fill="#FFFDF5">
+                    <circle class="anim-star" cx="130" cy="70" r="2"/><circle class="anim-star-2" cx="240" cy="44" r="1.8"/>
+                    <circle class="anim-star" cx="450" cy="36" r="2.2"/><circle class="anim-star-2" cx="670" cy="60" r="1.8"/>
+                    <circle class="anim-star" cx="790" cy="90" r="2"/>
+                  </g>
+                  <circle class="anim-orbit" cx="450" cy="245" r="126" fill="#A8C686" opacity="0.28"/>
+                  <g transform="translate(384, 152) scale(1.06)"><use href="#svg-couple-hug"></use></g>
+                  <g class="anim-sway" transform="translate(130, 306) scale(0.46)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(720, 306) scale(0.46)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="couple-scene-item" data-scene="4">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="sc5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="68%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFE89A"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#sc5)"/>
+                  <path d="M0 312 Q450 284 900 312 L900 390 L0 390 Z" fill="#84A863"/>
+                  <rect x="260" y="135" width="38" height="190" rx="10" fill="#7D6249"/>
+                  <circle cx="280" cy="116" r="88" fill="#A8C686"/><circle cx="210" cy="138" r="62" fill="#8FB36C"/><circle cx="350" cy="138" r="64" fill="#9BC078"/>
+                  <g transform="translate(360, 178) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                  <g class="anim-sway" transform="translate(650, 304) scale(0.48)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(760, 296) scale(0.5)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="couple-scene-item" data-scene="5">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="sc6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#245A91"/><stop offset="50%" stop-color="#A8C686"/><stop offset="100%" stop-color="#FFD966"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#sc6)"/>
+                  <circle class="anim-sun" cx="450" cy="240" r="115" fill="#FFFDF5" opacity="0.56"/>
+                  <path d="M0 302 Q450 264 900 302 L900 390 L0 390 Z" fill="#5F8247"/>
+                  <g transform="translate(388, 160) scale(0.98)"><use href="#svg-couple-hug"></use></g>
+                  <g class="anim-sway" transform="translate(88, 300) scale(0.5)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(755, 298) scale(0.5)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+            </div>
+            <div class="couple-caption-bar">
+              <h3 class="couple-caption-title" id="coupleCaptionTitle">Hugging While Watching Fireworks</h3>
+              <p class="couple-caption-text" id="coupleCaptionText">Blue and yellow lights burst across the night sky—tap anywhere above to launch more fireworks together.</p>
+            </div>
+          </div>
+
+          <div class="daisy-divider" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-family" class="story-section" aria-labelledby="family-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="eyebrow"><i class="fa-solid fa-house-chimney-heart"></i> Five Hearts, One Home</div>
+            <h2 id="family-heading" class="serif-title section-heading">A Little Dream Called Family</h2>
+            <p class="section-subtitle">A gentle imagined future of five hearts—loving, laughing, and growing together.</p>
+          </div>
+
+          <div class="family-badges reveal">
+            <div class="family-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #245A91, #A9D6F5);">
+                <svg width="46" height="46" viewBox="0 0 80 80" aria-hidden="true"><use href="#svg-man-blue" transform="translate(4, 2) scale(0.92)"></use></svg>
+              </div>
+              <div class="member-name">Ray</div>
+              <div class="member-role">Father • Blue</div>
+            </div>
+            <div class="family-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #FFD966, #F4C95D);">
+                <svg width="46" height="46" viewBox="0 0 84 84" aria-hidden="true"><use href="#svg-woman-yellow" transform="translate(4, 2) scale(0.92)"></use></svg>
+              </div>
+              <div class="member-name">Yajaira</div>
+              <div class="member-role">Mother • Yellow</div>
+            </div>
+            <div class="family-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #3A78B8, #A8C686);">
+                <svg width="46" height="46" viewBox="0 0 70 70" aria-hidden="true"><use href="#svg-son-rayne" transform="translate(3, 6) scale(0.9)"></use></svg>
+              </div>
+              <div class="member-name">Rayne Yohan</div>
+              <div class="member-role">Oldest Son</div>
+            </div>
+            <div class="family-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #A8C686, #FFD966);">
+                <svg width="46" height="46" viewBox="0 0 72 72" aria-hidden="true"><use href="#svg-daughter-raya" transform="translate(1, 6) scale(0.9)"></use></svg>
+              </div>
+              <div class="member-name">Raya Yvette</div>
+              <div class="member-role">Middle Daughter</div>
+            </div>
+            <div class="family-member-card">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #A9D6F5, #FFD966);">
+                <svg width="46" height="46" viewBox="0 0 72 72" aria-hidden="true"><use href="#svg-daughter-rayleigh" transform="translate(1, 6) scale(0.92)"></use></svg>
+              </div>
+              <div class="member-name">Rayleigh Yaji</div>
+              <div class="member-role">Youngest Daughter</div>
+            </div>
+          </div>
+
+          <div class="scene-selector-pills reveal" id="familyMomentPills">
+            <button type="button" class="scene-pill-btn active" data-moment="0">1. Family Hug</button>
+            <button type="button" class="scene-pill-btn" data-moment="1">2. Ray &amp; Rayne Yohan</button>
+            <button type="button" class="scene-pill-btn" data-moment="2">3. Yajaira &amp; Our Girls</button>
+            <button type="button" class="scene-pill-btn" data-moment="3">4. Laughing Together</button>
+            <button type="button" class="scene-pill-btn" data-moment="4">5. Family Fireworks</button>
+            <button type="button" class="scene-pill-btn" data-moment="5">6. Walking in Daisies</button>
+          </div>
+
+          <div class="family-stage reveal">
+            <div class="family-viewport">
+
+              <div class="family-moment-view active" data-moment="0">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="fm1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="52%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFE696"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#fm1)"/>
+                  <circle class="anim-sun" cx="450" cy="210" r="135" fill="#A8C686" opacity="0.28"/>
+                  <path d="M0 310 Q450 278 900 310 L900 390 L0 390 Z" fill="#7CA35E"/>
+                  
+                  <g transform="translate(256, 188) scale(0.95)">
+                    <use href="#svg-son-rayne"></use>
+                    <text x="34" y="138" text-anchor="middle" fill="#FFFDF5" font-size="12.5" font-weight="700">Rayne Yohan</text>
+                  </g>
+                  
+                  <g transform="translate(388, 152) scale(1.02)"><use href="#svg-couple-hug"></use></g>
+                  <text x="450" y="324" text-anchor="middle" fill="#FFFDF5" font-size="12" font-weight="700">Ray &amp; Yajaira</text>
+                  
+                  <g transform="translate(526, 196) scale(0.92)">
+                    <use href="#svg-daughter-raya"></use>
+                    <text x="36" y="134" text-anchor="middle" fill="#FFFDF5" font-size="12.5" font-weight="700">Raya Yvette</text>
+                  </g>
+                  
+                  <g transform="translate(610, 212) scale(0.84)">
+                    <use href="#svg-daughter-rayleigh"></use>
+                    <text x="36" y="128" text-anchor="middle" fill="#FFFDF5" font-size="13" font-weight="700">Rayleigh Yaji</text>
+                  </g>
+                  <g class="anim-sway" transform="translate(76, 302) scale(0.46)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(772, 300) scale(0.46)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="family-moment-view" data-moment="1">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="fm2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="70%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#A8C686"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#fm2)"/>
+                  <path d="M0 315 Q450 285 900 315 L900 390 L0 390 Z" fill="#7BA05B"/>
+                  <g transform="translate(362, 152)"><use href="#svg-man-blue"></use></g>
+                  <g transform="translate(474, 196)">
+                    <use href="#svg-son-rayne"></use>
+                    <text x="34" y="138" text-anchor="middle" fill="#FFFDF5" font-size="12" font-weight="700">Rayne Yohan</text>
+                  </g>
+                  <path d="M432 238 Q460 256 488 248" stroke="#245A91" stroke-width="5" stroke-linecap="round" fill="none"/>
+                  <g class="anim-sway" transform="translate(120, 304) scale(0.46)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(740, 304) scale(0.46)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="family-moment-view" data-moment="2">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="fm3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFE696"/><stop offset="65%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#A8C686"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#fm3)"/>
+                  <path d="M0 315 Q450 285 900 315 L900 390 L0 390 Z" fill="#8DB16A"/>
+                  <g transform="translate(298, 200) scale(0.95)">
+                    <use href="#svg-daughter-raya"></use>
+                    <text x="36" y="134" text-anchor="middle" fill="#FFFDF5" font-size="12.5" font-weight="700">Raya Yvette</text>
+                  </g>
+                  <g transform="translate(405, 152)"><use href="#svg-woman-yellow"></use></g>
+                  <g transform="translate(524, 214) scale(0.86)">
+                    <use href="#svg-daughter-rayleigh"></use>
+                    <text x="36" y="128" text-anchor="middle" fill="#FFFDF5" font-size="13" font-weight="700">Rayleigh Yaji</text>
+                  </g>
+                  <path d="M352 254 Q382 266 412 246" stroke="#C89B2E" stroke-width="4" stroke-linecap="round" fill="none"/>
+                  <path d="M486 246 Q514 268 542 260" stroke="#C89B2E" stroke-width="4" stroke-linecap="round" fill="none"/>
+                  <g class="anim-sway" transform="translate(95, 304) scale(0.48)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(750, 300) scale(0.48)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <div class="family-moment-view" data-moment="3">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="fm4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#A9D6F5"/><stop offset="55%" stop-color="#FFFDF5"/><stop offset="100%" stop-color="#FFD966"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#fm4)"/>
+                  <path d="M0 305 Q450 278 900 305 L900 390 L0 390 Z" fill="#8DB16A"/>
+                  <polygon points="240,350 660,350 615,310 285,310" fill="#FFFDF5" stroke="#F4C95D" stroke-width="3"/>
+                  <text class="anim-mote" x="340" y="150" font-size="22">💛</text>
+                  <text class="anim-mote-2" x="530" y="140" font-size="22">💙</text>
+                  <text class="anim-mote" x="440" y="110" font-size="22">🌼</text>
+                  <g transform="translate(388, 165) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                  <g transform="translate(292, 212) scale(0.84)"><use href="#svg-son-rayne"></use></g>
+                  <g transform="translate(524, 218) scale(0.82)"><use href="#svg-daughter-raya"></use></g>
+                  <g transform="translate(588, 232) scale(0.72)"><use href="#svg-daughter-rayleigh"></use></g>
+                </svg>
+              </div>
+
+              <div class="family-moment-view" data-moment="4">
+                <div class="fw-interactive-host" id="familyFwHost">
+                  <canvas id="family-fw-canvas" aria-label="Interactive family fireworks night sky"></canvas>
+                  <svg class="fw-overlay-svg" viewBox="0 0 900 390" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M0 326 Q450 298 900 326 L900 390 L0 390 Z" fill="#102540"/>
+                    <g transform="translate(274, 200) scale(0.88)"><use href="#svg-son-rayne"></use></g>
+                    <g transform="translate(390, 164) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                    <g transform="translate(524, 206) scale(0.85)"><use href="#svg-daughter-raya"></use></g>
+                    <g transform="translate(592, 222) scale(0.75)"><use href="#svg-daughter-rayleigh"></use></g>
+                  </svg>
+                  <span class="fw-tap-badge"><i class="fa-solid fa-sparkles"></i> Tap sky for family fireworks</span>
+                </div>
+              </div>
+
+              <div class="family-moment-view" data-moment="5">
+                <svg viewBox="0 0 900 390" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="fm6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#245A91"/><stop offset="50%" stop-color="#A8C686"/><stop offset="100%" stop-color="#FFD966"/></linearGradient></defs>
+                  <rect width="900" height="390" fill="url(#fm6)"/>
+                  <circle cx="450" cy="240" r="120" fill="#FFFDF5" opacity="0.48"/>
+                  <path d="M0 302 Q450 274 900 302 L900 390 L0 390 Z" fill="#5B7E43"/>
+                  <g transform="translate(274, 192) scale(0.88)"><use href="#svg-son-rayne"></use></g>
+                  <g transform="translate(390, 158) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                  <g transform="translate(524, 198) scale(0.85)"><use href="#svg-daughter-raya"></use></g>
+                  <g transform="translate(592, 214) scale(0.75)"><use href="#svg-daughter-rayleigh"></use></g>
+                  <g class="anim-sway" transform="translate(72, 296) scale(0.48)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(762, 296) scale(0.48)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+            </div>
+            <div class="couple-caption-bar">
+              <h3 class="couple-caption-title" id="familyCaptionTitle">A Warm Family Hug</h3>
+              <p class="couple-caption-text" id="familyCaptionText">Ray and Yajaira embracing with Rayne Yohan, Raya Yvette, and Rayleigh Yaji right by their side.</p>
+            </div>
+          </div>
+
+          <div class="family-letter-card reveal">
+            <svg width="40" height="40" viewBox="0 0 100 100" style="margin-bottom: 10px;" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+            <p class="handwritten" style="margin-bottom: 0;">
+              "This is one of the futures I sometimes imagine — not because I expect life to follow a perfect plan, but because the thought of building a loving home with you makes me smile. A home where everyone is heard, where kindness matters, and where love is shown through actions every day."
+            </p>
+          </div>
+
+          <div class="daisy-divider" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-daisy-playground" class="story-section" aria-labelledby="daisy-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="eyebrow"><i class="fa-solid fa-seedling"></i> Three Interactive Surprises</div>
+            <h2 id="daisy-heading" class="serif-title section-heading">Our Daisy Garden</h2>
+            <p class="section-subtitle">Click all 30 daisies for a special blooming celebration, open the Golden Daisy, or catch falling daisies.</p>
+          </div>
+
+          <div class="playground-tabs reveal" role="tablist">
+            <button type="button" class="playground-tab active" data-tab="pg-garden" role="tab" aria-selected="true">🌼 30 Daisy Notes</button>
+            <button type="button" class="playground-tab" data-tab="pg-golden" role="tab" aria-selected="false">✨ Golden Daisy Secret</button>
+            <button type="button" class="playground-tab" data-tab="pg-game" role="tab" aria-selected="false">🧺 Catch Happiness</button>
+          </div>
+
+          <div id="pg-garden" class="playground-panel active reveal" role="tabpanel">
+            <h3 class="serif-title" style="font-size: 1.45rem; margin-bottom: 6px;">30 Daisies, 30 Reasons I Treasure You</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px;">Tap every daisy to bloom its unique message—unlock all 30 for a special daisy shower!</p>
+
+            <div class="daisy-garden-toolbar">
+              <span class="daisy-counter-pill" id="daisy30Counter"><i class="fa-solid fa-seedling"></i> 0 of 30 daisies bloomed</span>
+              <button type="button" class="btn-primary" id="petalShowerBtn" style="padding: 9px 18px; font-size: 0.86rem;">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Release Daisy Petal Shower
+              </button>
+            </div>
+
+            <div class="all30-banner" id="all30Banner" aria-live="polite">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+              <span>All 30 daisies bloomed for you, <span class="ph-herName">Yajaira</span>! Every single word is yours forever 🌼💛💙</span>
+              <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+            </div>
+
+            <div class="daisy-30-grid" id="daisy30Grid"></div>
+
+            <div class="daisy-note-box" id="daisyNoteDisplay" aria-live="polite">
+              Tap any daisy above to reveal its heartfelt message... 🌼
+            </div>
+          </div>
+
+          <div id="pg-golden" class="playground-panel" role="tabpanel">
+            <h3 class="serif-title" style="font-size: 1.45rem; margin-bottom: 8px;">The Golden Daisy Secret</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem;">One special golden daisy holds a secret letter tucked away just for you.</p>
+            <button type="button" class="golden-daisy-trigger" id="goldenDaisyBtn" aria-label="Open the secret golden daisy letter">
+              <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-golden-daisy"></use></svg>
+            </button>
+            <p style="font-size: 0.86rem; font-weight: 700; color: var(--yellow-deep);">Tap to Open Secret Letter ✨</p>
+          </div>
+
+          <div id="pg-game" class="playground-panel" role="tabpanel">
+            <h3 class="serif-title" style="font-size: 1.45rem; margin-bottom: 6px;">Catch Falling Daisies</h3>
+            <p style="color: var(--text-muted); font-size: 0.94rem;">Move your basket (mouse, touch drag, or arrow keys) to catch 15 falling daisies!</p>
+            <div style="margin-top: 10px;">
+              <span class="eyebrow" id="gameScoreLabel" style="margin-bottom: 0;">Caught: 0 / 15</span>
+            </div>
+            <div class="game-canvas-wrap" id="gameCanvasWrap">
+              <canvas id="catch-game-canvas"></canvas>
+              <div class="game-overlay" id="gameStartOverlay">
+                <svg width="54" height="54" viewBox="0 0 100 100" style="margin-bottom: 10px;" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+                <h4 class="serif-title" style="font-size: 1.3rem; margin-bottom: 8px;">Collect a Basket of Daisies</h4>
+                <button type="button" class="btn-primary" id="startCatchGameBtn">Start Playing 🌼</button>
+              </div>
+              <div class="game-overlay hidden" id="gameWinOverlay">
+                <svg width="56" height="56" viewBox="0 0 100 100" style="margin-bottom: 10px;" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+                <h4 class="serif-title" style="font-size: 1.35rem; color: var(--green-deep); margin-bottom: 8px;">A Garden Full of Joy! 🌼</h4>
+                <p style="font-size: 0.94rem; max-width: 360px; margin-bottom: 16px;">You caught 15 daisies! May your life always be filled with just as many bright, peaceful moments.</p>
+                <button type="button" class="btn-primary" id="replayCatchGameBtn">Play Again</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="daisy-divider" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 100 100"><use href="#svg-daisy"></use></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-proposal" class="story-section" aria-labelledby="proposal-heading">
+        <div class="container">
+          <div class="proposal-stage reveal" id="proposalStage">
+            <canvas id="proposal-canvas" aria-hidden="true"></canvas>
+
+            <div class="proposal-inner">
+              
+              <div class="proposal-trigger-wrap" id="proposalTriggerWrap">
+                <div class="eyebrow" style="background: rgba(255,253,245,0.12); color: var(--yellow-soft); border-color: rgba(255,217,102,0.5);">
+                  <i class="fa-solid fa-star"></i> One Last Question Under the Stars
+                </div>
+                <h2 id="proposal-heading" class="serif-title" style="font-size: clamp(1.7rem, 4.4vw, 2.5rem); color: #FFFDF5; margin-bottom: 10px;">
+                  A Single Glowing Daisy Waits in the Night Sky...
+                </h2>
+                <p style="color: var(--blue-sky); max-width: 540px; margin: 0 auto;">
+                  When you're ready, tap the yellow daisy below.
+                </p>
+                <button type="button" class="night-daisy-btn" id="startProposalBtn" aria-label="Reveal the final proposal">
+                  <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+                </button>
+                <p style="font-size: 0.85rem; color: var(--yellow-soft); font-weight: 700;">Tap the Glowing Daisy</p>
+              </div>
+
+              <div class="proposal-reveal-flow" id="proposalRevealFlow">
+                <div class="green-heart-emblem" aria-hidden="true">
+                  <svg width="76" height="76" viewBox="0 0 100 100">
+                    <defs>
+                      <linearGradient id="greenHeartGrad" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#FFD966"/><stop offset="50%" stop-color="#A8C686"/><stop offset="100%" stop-color="#A9D6F5"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M50 86 C20 66, 8 46, 14 29 C20 14, 38 14, 50 28 C62 14, 80 14, 86 29 C92 46, 80 66, 50 86 Z" fill="url(#greenHeartGrad)" stroke="#FFFDF5" stroke-width="2.5"/>
+                  </svg>
+                </div>
+
+                <svg width="160" height="128" viewBox="0 0 140 120" style="margin: 0 auto 8px; display: block;" aria-hidden="true">
+                  <g transform="translate(8, 2) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                </svg>
+
+                <div class="proposal-letter-box">
+                  <p>Yajaira,</p>
+                  <p>
+                    If there is one thing I want you to know after everything you've just read, it's that you are someone I genuinely treasure.
+                  </p>
+                  <p>
+                    I don't know every detail of what tomorrow will bring. I don't know every challenge life will place in front of us. But I know that the thought of building a future with you is something that makes my heart happy.
+                  </p>
+                  <p>
+                    I want to celebrate your achievements, comfort you on difficult days, laugh with you over the smallest things, and continue discovering life beside you.
+                  </p>
+                  <p>
+                    I don't just want the beautiful pictures, the perfect dates, or the exciting beginnings. I dream about the ordinary days too the quiet mornings, the shared meals, the silly conversations, and the little moments that slowly become a lifetime of memories.
+                  </p>
+                  <p style="margin-bottom: 0;">
+                    So today, after your exam, I have one very special question to ask you...
+                  </p>
+                </div>
+
+                <h3 class="proposal-question-display">Yajaira, Will You Marry Me?</h3>
+
+                <div class="surname-box">
+                  <p style="font-size: 0.96rem; color: #FFFDF5;">
+                    And if one day we get to build that future together, would you be happy to carry the family name <strong>Dordines</strong>?
+                  </p>
+                  <div class="proposed-name">Yajaira Dordines</div>
+                </div>
+
+                <div class="proposal-choices" id="proposalChoices">
+                  <button type="button" class="btn-primary proposal-yes-trigger">YES, I WOULD LOVE THAT! 💛</button>
+                  <button type="button" class="btn-blue proposal-yes-trigger">YES, FOREVER WITH YOU! 💙</button>
+                </div>
+
+                <div class="proposal-response-card" id="proposalYesCard" aria-live="polite">
+                  <svg width="160" height="125" viewBox="0 0 140 120" style="margin: 0 auto 10px; display: block;" aria-hidden="true">
+                    <g transform="translate(8, 2) scale(0.95)"><use href="#svg-couple-hug"></use></g>
+                  </svg>
+                  <h4 class="serif-title" style="font-size: clamp(1.65rem, 4vw, 2.3rem); color: var(--yellow-soft); margin-bottom: 8px;">
+                    A beautiful new chapter begins.
+                  </h4>
+                  <p class="serif-title" style="font-size: 1.25rem; color: #FFFFFF; margin-bottom: 10px;">
+                    Ray &amp; Yajaira — A Dream of Forever.
+                  </p>
+                  <p style="font-size: 0.94rem; color: var(--blue-sky); max-width: 540px; margin: 0 auto;">
+                    Yellow and Blue blending into Green—thank you for saying yes to a lifetime of little moments together.
+                  </p>
+
+                  <div class="certificate-wrapper" id="foreverCertificateExport">
+                    <div class="certificate-inner">
+                      <svg width="54" height="54" viewBox="0 0 100 100" style="margin-bottom: 6px;" aria-hidden="true"><use href="#svg-daisy"></use></svg>
+                      <h5 class="cert-title">OFFICIAL FOREVER PROMISE CERTIFICATE</h5>
+                      <p class="cert-subtitle">A Heartfelt Keepsake Celebrating a Promise of Forever Between</p>
+
+                      <div class="cert-parties">
+                        <div>
+                          <div class="cert-field-label">The Sunshine (Yellow)</div>
+                          <div class="cert-field-value">Yajaira</div>
+                        </div>
+                        <div>
+                          <div class="cert-field-label">The Blue Sky (Blue)</div>
+                          <div class="cert-field-value">John Raymart G Dordines</div>
+                        </div>
+                        <div>
+                          <div class="cert-field-label">Date Said Yes</div>
+                          <div class="cert-field-value" id="certYesDate">—</div>
+                        </div>
+                      </div>
+
+                      <p style="font-family: var(--font-serif); font-style: italic; font-size: 1.05rem; color: var(--green-deep); margin-bottom: 12px;">
+                        Future Family Dream: <strong>John Raymart G Dordines &amp; Yajaira Dordines</strong>
+                      </p>
+
+                      <ul class="cert-vows">
+                        <li>🌼 <strong>1. Respect &amp; Kindness</strong> — Always honoring each other's heart, dreams, and individuality.</li>
+                        <li>💙 <strong>2. Patience &amp; Understanding</strong> — Choosing gentle communication over silence on every kind of day.</li>
+                        <li>💛 <strong>3. Everyday Joy</strong> — Cherishing the quiet mornings, silly laughs, and ordinary moments together.</li>
+                        <li>🌿 <strong>4. Growing Together</strong> — Keeping our Yellow and Blue alive as we blend into a lifetime of Green.</li>
+                      </ul>
+
+                      <div class="cert-signatures">
+                        <div>
+                          <div class="sig-line">Yajaira</div>
+                          <div class="sig-role">Said Yes With All Her Heart</div>
+                        </div>
+                        <div>
+                          <div class="sig-line">Ray</div>
+                          <div class="sig-role">Promising a Lifetime of Love</div>
+                        </div>
+                      </div>
+
+                      <p style="font-family: var(--font-serif); font-style: italic; font-size: 0.96rem; color: var(--blue-deep); margin-bottom: 8px;">
+                        "You are my sunshine, I am your blue sky, and together we grow into something beautiful."
+                      </p>
+                      <p style="font-size: 0.72rem; color: var(--text-muted);">
+                        * Symbolic romantic keepsake certificate celebrating our promise of forever (not a legally binding document or legal name change).
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="cert-export-row">
+                    <button type="button" class="btn-primary" id="downloadCertPdfBtn">
+                      <i class="fa-solid fa-file-pdf"></i> Download Certificate (PDF)
+                    </button>
+                    <button type="button" class="btn-blue" id="downloadCertPngBtn">
+                      <i class="fa-solid fa-image"></i> Download Certificate (PNG)
+                    </button>
+                    <button type="button" class="btn-secondary" id="printCertBtn">
+                      <i class="fa-solid fa-print"></i> Print Certificate
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="section-finale" class="story-section" aria-labelledby="finale-heading" style="padding-bottom: 84px;">
+        <div class="container">
+          <div class="finale-panorama reveal" id="finalePanorama">
+            <canvas id="finale-canvas" aria-hidden="true"></canvas>
+
+            <div class="finale-content">
+              <div class="eyebrow" style="background: rgba(255,253,245,0.16); color: var(--yellow-soft); border-color: rgba(255,217,102,0.5);">
+                <i class="fa-solid fa-infinity"></i> A Lifetime of Blue and Yellow
+              </div>
+
+              <div class="finale-art-box">
+                <svg viewBox="0 0 700 265" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="Ray, Yajaira, and their three imagined children in a daisy field under stars">
+                  <defs>
+                    <linearGradient id="finGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#0D203B"/><stop offset="48%" stop-color="#245A91"/><stop offset="76%" stop-color="#A8C686"/><stop offset="100%" stop-color="#FFD966"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="700" height="265" fill="url(#finGrad)"/>
+                  <circle class="anim-sun" cx="350" cy="182" r="98" fill="#FFFDF5" opacity="0.45"/>
+                  <path d="M0 212 Q350 182 700 212 L700 265 L0 265 Z" fill="#5B7E43"/>
+                  <g transform="translate(175, 84)">
+                    <g transform="translate(0, 32) scale(0.76)"><use href="#svg-son-rayne"></use></g>
+                    <g transform="translate(124, 14) scale(0.92)"><use href="#svg-couple-hug"></use></g>
+                    <g transform="translate(256, 36) scale(0.74)"><use href="#svg-daughter-raya"></use></g>
+                    <g transform="translate(324, 48) scale(0.66)"><use href="#svg-daughter-rayleigh"></use></g>
+                  </g>
+                  <g class="anim-sway" transform="translate(64, 212) scale(0.42)"><use href="#svg-daisy"></use></g>
+                  <g class="anim-sway-alt" transform="translate(595, 210) scale(0.42)"><use href="#svg-daisy"></use></g>
+                </svg>
+              </div>
+
+              <h2 id="finale-heading" class="serif-title" style="font-size: clamp(1.5rem, 3.8vw, 2.15rem); color: #FFFDF5; margin-bottom: 12px;">
+                "You are my sunshine, I am your blue sky, and together, perhaps, we can grow into something beautiful."
+              </h2>
+              <p style="font-size: 1rem; color: #FFF8D8; max-width: 610px; margin: 0 auto 24px;">
+                This isn't a promise that life will always be easy. It's a dream I hope we can build, one beautiful day at a time.
+              </p>
+
+              <div style="margin-bottom: 26px;">
+                <p style="font-family: var(--font-hand); font-size: 1.55rem; color: var(--yellow-soft);">With all my love,</p>
+                <p class="serif-title" style="font-size: 1.8rem; color: #FFFFFF;">Ray</p>
+                <p style="font-size: 0.9rem; color: var(--blue-sky); font-weight: 700;">For Yajaira. 🌼💙💛</p>
+              </div>
+
+              <button type="button" class="btn-primary" id="replayAllBtn">
+                <i class="fa-solid fa-rotate-left"></i> Replay Our Story
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div> 
+
+  </main>
+
+  <div id="secretModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="secretModalTitle">
+    <div class="modal-sheet">
+      <div style="text-align: center; margin-bottom: 16px;">
+        <svg width="56" height="56" viewBox="0 0 100 100" style="margin-bottom: 8px;" aria-hidden="true"><use href="#svg-golden-daisy"></use></svg>
+        <h3 id="secretModalTitle" class="serif-title" style="font-size: 1.6rem; color: var(--blue-deep);">A Secret Letter From the Golden Daisy</h3>
+      </div>
+      <div class="handwritten">
+        <p>Dearest <span class="ph-herName">Yajaira</span>,</p>
+        <p>
+          You found the secret golden daisy! If you ever open this on a tired evening, remember that somewhere out here, someone is deeply grateful simply that you exist.
+        </p>
+        <p>
+          <span class="ph-secretMessage">I LOVE YOU SO MUCH</span>
+        </p>
+        <p>
+          Thank you for bringing so much warmth and brightness into my days. Keep shining in your golden yellow I'll always be right here in my steady blue, cheering for you.
+        </p>
+        <p style="text-align: right; color: var(--blue-deep); font-weight: 700;">Forever cheering for you, <span class="ph-yourName">Ray</span> 🌼</p>
+      </div>
+      <div style="text-align: center; margin-top: 22px;">
+        <button type="button" class="btn-primary" id="closeSecretModalBtn">Close &amp; Return</button>
+      </div>
+    </div>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
+    <defs>
+      
+      <g id="svg-daisy">
+        <g fill="#FFFFFF" stroke="#E9DFC5" stroke-width="1.4">
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(30 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(60 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(90 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(120 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(150 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(180 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(210 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(240 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(270 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(300 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(330 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="15" fill="#FFD966" stroke="#F4C95D" stroke-width="2"/>
+        <circle cx="46" cy="46" r="4" fill="#FFF7D1" opacity="0.85"/>
+      </g>
+
+      <g id="svg-golden-daisy">
+        <g fill="#FFE696" stroke="#D8A733" stroke-width="1.5">
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(0 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(30 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(60 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(90 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(120 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(150 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(180 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(210 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(240 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(270 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(300 50 50)"/>
+          <ellipse cx="50" cy="18" rx="9" ry="18" transform="rotate(330 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="16" fill="#F4C95D" stroke="#FFFFFF" stroke-width="2"/>
+      </g>
+
+      <g id="svg-man-blue">
+        <circle cx="36" cy="28" r="18" fill="#A9D6F5" stroke="#245A91" stroke-width="1.6"/>
+        <path d="M18 24 C20 10, 52 10, 54 24 C46 18, 26 18, 18 24 Z" fill="#1B426B"/>
+        <path d="M16 54 C18 46, 54 46, 56 54 L60 148 L12 148 Z" fill="#245A91" stroke="#A9D6F5" stroke-width="1.5"/>
+      </g>
+
+      <g id="svg-woman-yellow">
+        <path d="M14 34 C12 10, 64 10, 62 34 C66 64, 65 96, 56 116 L20 116 C11 96, 10 64, 14 34 Z" fill="#D49B2A"/>
+        <circle cx="38" cy="30" r="17" fill="#FFF3C4" stroke="#E2B648" stroke-width="1.5"/>
+        <path d="M21 26 C24 14, 52 14, 55 26 C48 21, 30 21, 21 26 Z" fill="#D49B2A"/>
+        <g transform="translate(45, 16) scale(0.18)"><use href="#svg-daisy"></use></g>
+        <path d="M20 52 C24 46, 52 46, 56 52 L66 144 L10 144 Z" fill="#FFD966" stroke="#FFFDF5" stroke-width="1.6"/>
+      </g>
+
+      <g id="svg-couple-hug">
+        <ellipse cx="62" cy="84" rx="54" ry="52" fill="#A8C686" opacity="0.34"/>
+        
+        <circle cx="42" cy="32" r="18" fill="#A9D6F5" stroke="#245A91" stroke-width="1.5"/>
+        <path d="M24 28 C26 14, 58 14, 60 28 C52 22, 32 22, 24 28 Z" fill="#1B426B"/>
+        <path d="M20 58 C24 48, 56 48, 60 60 L60 154 L16 154 Z" fill="#245A91" stroke="#A9D6F5" stroke-width="1.4"/>
+        
+        <path d="M56 38 C58 14, 102 18, 104 44 C108 72, 106 100, 96 120 L62 116 C54 96, 54 66, 56 38 Z" fill="#D49B2A"/>
+        <circle cx="76" cy="40" r="16.5" fill="#FFF3C4" stroke="#E2B648" stroke-width="1.4"/>
+        <path d="M60 36 C64 24, 88 24, 92 38 C85 31, 68 31, 60 36 Z" fill="#D49B2A"/>
+        <g transform="translate(81, 25) scale(0.17)"><use href="#svg-daisy"></use></g>
+        <path d="M58 62 C64 52, 90 54, 96 64 L106 154 L54 154 Z" fill="#FFD966" stroke="#FFFDF5" stroke-width="1.5"/>
+        
+        <path d="M52 64 Q72 68 84 78" stroke="#A9D6F5" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <path d="M64 82 Q48 86 34 82" stroke="#FFD966" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+      </g>
+
+      <g id="svg-son-rayne">
+        <path d="M18 28 C18 12, 50 12, 50 28 C44 21, 24 21, 18 28 Z" fill="#1B426B"/>
+        <circle cx="34" cy="30" r="14" fill="#A9D6F5" stroke="#245A91" stroke-width="1.3"/>
+        <rect x="19" y="48" width="30" height="72" rx="11" fill="#3570AC"/>
+      </g>
+
+      <g id="svg-daughter-raya">
+        <ellipse cx="14" cy="38" rx="9" ry="15" transform="rotate(14 14 38)" fill="#C98F24"/>
+        <ellipse cx="58" cy="38" rx="9" ry="15" transform="rotate(-14 58 38)" fill="#C98F24"/>
+        <circle cx="36" cy="30" r="13.5" fill="#FFF3C4" stroke="#E2B648" stroke-width="1.3"/>
+        <path d="M22 28 C25 14, 47 14, 50 28 C44 22, 28 22, 22 28 Z" fill="#C98F24"/>
+        <circle cx="20" cy="24" r="3.8" fill="#FFD966" stroke="#FFFFFF" stroke-width="1"/>
+        <circle cx="52" cy="24" r="3.8" fill="#FFD966" stroke="#FFFFFF" stroke-width="1"/>
+        <path d="M23 47 L49 47 L56 116 L16 116 Z" fill="#A8C686" stroke="#FFFFFF" stroke-width="1.2"/>
+      </g>
+
+      <g id="svg-daughter-rayleigh">
+        <circle cx="36" cy="11" r="7.5" fill="#C98F24"/>
+        <path d="M20 30 C20 14, 52 14, 52 30 C54 44, 52 54, 46 58 L26 58 C20 54, 18 44, 20 30 Z" fill="#C98F24"/>
+        <circle cx="36" cy="31" r="12.5" fill="#FFF3C4" stroke="#E2B648" stroke-width="1.2"/>
+        <path d="M24 29 C27 18, 45 18, 48 29 C42 24, 30 24, 24 29 Z" fill="#C98F24"/>
+        <g transform="translate(29, 10) scale(0.14)"><use href="#svg-daisy"></use></g>
+        <path d="M24 47 L48 47 L54 106 L18 106 Z" fill="#A9D6F5" stroke="#FFFFFF" stroke-width="1.2"/>
+      </g>
+    </defs>
+  </svg>
+
+  <script>
+
+    const CONFIG = {
+      herName: "Yajaira",
+      yourName: "Ray",
+      herDetail: "the way your eyes light up when you talk about things you love",
+      favoriteMemory: "our quiet late-night talks and the laughs we shared",
+      secretMessage: "No matter how busy or tiring life gets, you will always be my favorite person to come home to.",
+      musicSrc: "Can't Help Falling In Love.mp3",
+      defaultVolume: 0.45
+    };
+
+    const DAISY_30_MESSAGES = [
+      "1. You finished your exam with grace—I'm so proud of how hard you tried.",
+      "2. Your smile has a gentle way of chasing away even my heaviest days.",
+      "3. The kindness you show others without expecting anything back is truly rare.",
+      "4. Listening to your random stories will always be one of my favorite things.",
+      "5. You don't have to be perfect—your real, honest self is already more than enough.",
+      "6. Your laugh is genuinely one of the warmest sounds in the world to me.",
+      "7. I admire how bravely you keep moving forward even when you're tired.",
+      "8. You bring sunshine into ordinary afternoons just by being yourself.",
+      "9. Your little habits—the ones you don't even notice—are some of the things I adore most.",
+      "10. Talking with you makes even simple hours feel like favorite memories.",
+      "11. You deserve patience, gentleness, and someone who truly listens.",
+      "12. Your dreams matter, and I'll always be cheering loudly from the front row.",
+      "13. Even on your quiet days, your presence feels peaceful and comforting.",
+      "14. You never pretend to be someone you're not, and I respect that so much.",
+      "15. Please remember to rest, drink water, and be kind to yourself today.",
+      "16. You make me want to become a calmer, wiser, and better man every day.",
+      "17. I love how deeply and genuinely you care about the people you love.",
+      "18. Your determination inspires me more than you probably realize.",
+      "19. Every small effort you put into your goals deserves to be celebrated.",
+      "20. You are my bright yellow sunshine—warm, radiant, and full of hope.",
+      "21. Even your little imperfections make you wonderfully human and easy to love.",
+      "22. Thank you for trusting me with your thoughts, your worries, and your smiles.",
+      "23. Whenever I think about the future, my favorite versions always include you.",
+      "24. You deserve mornings that start softly and nights that feel safe.",
+      "25. I appreciate every tiny gesture of care you've ever shared with me.",
+      "26. Loving you feels peaceful—like coming home after a long day.",
+      "27. You have a heart that shines quietly and touches everyone around you.",
+      "28. No grade or bad day will ever lessen how extraordinary you are.",
+      "29. Together, our yellow and blue grow into something neither of us could make alone.",
+      "30. Simply being you, Yajaira, is more than enough reason to cherish you forever."
+    ];
+
+    const COUPLE_CAPTIONS = [
+      { title: "Hugging While Watching Fireworks", text: "Blue and yellow lights burst across the night sky—tap anywhere above to launch more fireworks together." },
+      { title: "Hugging Beneath a Sunset", text: "Yellow warmth and blue calm embracing as golden sunlight fades into evening." },
+      { title: "Holding Hands in a Field of Daisies", text: "Standing side by side where our two colors grow into a meadow of green." },
+      { title: "Dancing Beneath the Stars", text: "No music needed—just two hearts moving gently under a starry blue sky." },
+      { title: "Sitting Together Under a Tree", text: "A quiet afternoon in the shade, talking about everything and nothing at all." },
+      { title: "Walking Toward a Glowing Horizon", text: "Stepping forward hand in hand toward every tomorrow waiting ahead." }
+    ];
+
+    const FAMILY_CAPTIONS = [
+      { title: "A Warm Family Hug", text: "Ray and Yajaira embracing with Rayne Yohan, Raya Yvette, and Rayleigh Yaji right by their side." },
+      { title: "Ray & Rayne Yohan", text: "Holding our oldest son's hand—teaching him strength, kindness, and how to stand tall." },
+      { title: "Yajaira, Raya Yvette & Rayleigh Yaji", text: "Mother and daughters sharing sunshine, pigtails, daisy bows, and endless laughter." },
+      { title: "Everyone Laughing Together", text: "A simple weekend picnic filled with silly stories, snacks, and warm hearts." },
+      { title: "Family Watching Fireworks", text: "Tap the night sky above to launch blue & yellow fireworks for all five hearts." },
+      { title: "Walking Through a Field of Daisies", text: "Five hearts walking together into a bright, blended green future." }
+    ];
+
+    let toastTimer = null;
+
+    function applyPersonalization() {
+      const mapping = {
+        ".ph-herName": CONFIG.herName,
+        ".ph-yourName": CONFIG.yourName,
+        ".ph-herDetail": CONFIG.herDetail,
+        ".ph-favoriteMemory": CONFIG.favoriteMemory,
+        ".ph-secretMessage": CONFIG.secretMessage
+      };
+      Object.entries(mapping).forEach(([sel, val]) => {
+        document.querySelectorAll(sel).forEach(el => {
+          el.textContent = val;
+        });
+      });
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2900);
+    }
+
+    const MusicController = (() => {
+      const audio = document.getElementById("bgAudio");
+      const targetVol = typeof CONFIG.defaultVolume === "number" ? CONFIG.defaultVolume : 0.45;
+      let audioMissing = false;
+      let fadeTimer = null;
+
+      audio.src = CONFIG.musicSrc;
+      audio.loop = true;
+      audio.muted = false;
+      audio.volume = targetVol;
+
+      audio.addEventListener("error", () => {
+        audioMissing = true;
+      });
+
+      function fadeTo(dest, ms = 750) {
+        clearInterval(fadeTimer);
+        const start = audio.volume;
+        const steps = 16;
+        let step = 0;
+        fadeTimer = setInterval(() => {
+          step++;
+          audio.volume = Math.max(0, Math.min(1, start + (dest - start) * (step / steps)));
+          if (step >= steps) {
+            clearInterval(fadeTimer);
+            audio.volume = Math.max(0, Math.min(1, dest));
+          }
+        }, ms / steps);
+      }
+
+      function play() {
+        if (audioMissing || !CONFIG.musicSrc) return;
+        audio.loop = true;
+        audio.muted = false;
+        if (!audio.paused) return;
+
+        audio.volume = 0;
+        const p = audio.play();
+        if (p !== undefined) {
+          p.then(() => {
+            fadeTo(targetVol, 800);
+          }).catch(() => {
+            audio.volume = targetVol;
+          });
+        }
+      }
+
+      return { play };
+    })();
+
+    const AmbientCanvas = (() => {
+      const canvas = document.getElementById("ambient-canvas");
+      const ctx = canvas.getContext("2d");
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let w = 0, h = 0;
+      let ambient = [];
+      let bursts = [];
+
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      }
+
+      function seed() {
+        ambient = [];
+        const count = prefersReduced ? 10 : Math.min(48, Math.floor(window.innerWidth / 28));
+        for (let i = 0; i < count; i++) {
+          const r = Math.random();
+          const type = r < 0.42 ? "petal" : r < 0.72 ? "yellow" : "blue";
+          ambient.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            size: type === "petal" ? 5 + Math.random() * 4 : 2 + Math.random() * 2.5,
+            vy: 0.25 + Math.random() * 0.55,
+            vx: (Math.random() - 0.5) * 0.42,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.02,
+            alpha: 0.35 + Math.random() * 0.5,
+            type
+          });
+        }
+      }
+
+      function spawnBurst(originX = w * 0.5, originY = h * 0.5, count = 56) {
+        if (prefersReduced) return;
+        const kinds = ["daisy", "petal", "yellow", "blue", "green"];
+        for (let i = 0; i < count; i++) {
+          const ang = Math.random() * Math.PI * 2;
+          const spd = 1.6 + Math.random() * 4.5;
+          bursts.push({
+            x: originX + (Math.random() - 0.5) * 32,
+            y: originY + (Math.random() - 0.5) * 32,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd - 1.5,
+            gravity: 0.032,
+            size: 6 + Math.random() * 6,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.07,
+            kind: kinds[i % kinds.length],
+            life: 1.05
+          });
+        }
+      }
+
+      function spawnPetalShower(mega = false) {
+        if (prefersReduced) return;
+        const isMobile = window.innerWidth < 600;
+        const topCount = mega ? (isMobile ? 48 : 74) : (isMobile ? 28 : 44);
+        for (let i = 0; i < topCount; i++) {
+          const isFullDaisy = i % 3 !== 0;
+          bursts.push({
+            x: Math.random() * w,
+            y: -24 - Math.random() * 260,
+            vx: (Math.random() - 0.5) * 1.4,
+            vy: 1.15 + Math.random() * 1.85,
+            gravity: 0.008,
+            size: isFullDaisy ? 13 + Math.random() * 10 : 7 + Math.random() * 5,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.055,
+            kind: isFullDaisy ? "daisy" : "petal",
+            life: 1.4
+          });
+        }
+
+        if (mega) {
+          const riseCount = isMobile ? 20 : 34;
+          for (let i = 0; i < riseCount; i++) {
+            const kinds = ["daisy", "yellow", "blue", "green"];
+            bursts.push({
+              x: Math.random() * w,
+              y: h + 20 + Math.random() * 110,
+              vx: (Math.random() - 0.5) * 1.2,
+              vy: -1.7 - Math.random() * 2.2,
+              gravity: -0.004,
+              size: kinds[i % 4] === "daisy" ? 12 + Math.random() * 8 : 6 + Math.random() * 4,
+              angle: Math.random() * Math.PI * 2,
+              spin: (Math.random() - 0.5) * 0.05,
+              kind: kinds[i % 4],
+              life: 1.35
+            });
+          }
+        }
+      }
+
+      function drawMiniDaisy(x, y, size, angle) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(angle);
+        ctx.fillStyle = "#FFFFFF";
+        ctx.strokeStyle = "rgba(244, 201, 93, 0.72)";
+        ctx.lineWidth = 0.8;
+        for (let i = 0; i < 8; i++) {
+          ctx.save();
+          ctx.rotate((i * Math.PI) / 4);
+          ctx.beginPath();
+          ctx.ellipse(0, -size * 0.55, size * 0.22, size * 0.42, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+        }
+        ctx.fillStyle = "#FFD966";
+        ctx.beginPath();
+        ctx.arc(0, 0, size * 0.32, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function loop() {
+        ctx.clearRect(0, 0, w, h);
+
+        ambient.forEach(p => {
+          if (!prefersReduced) {
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.angle) * 0.25;
+            p.angle += p.spin;
+          }
+          if (p.y > h + 15) { p.y = -15; p.x = Math.random() * w; }
+          if (p.x > w + 15) p.x = -15;
+          if (p.x < -15) p.x = w + 15;
+
+          ctx.save();
+          ctx.globalAlpha = p.alpha;
+          if (p.type === "petal") {
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.angle);
+            ctx.fillStyle = "#FFFFFF";
+            ctx.strokeStyle = "rgba(244, 201, 93, 0.45)";
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.size * 0.5, p.size, 0, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.stroke();
+          } else {
+            const color = p.type === "yellow" ? "#FFD966" : "#A9D6F5";
+            ctx.fillStyle = color;
+            ctx.shadowColor = color;
+            ctx.shadowBlur = 10;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        });
+
+        bursts = bursts.filter(b => b.life > 0.02);
+        bursts.forEach(b => {
+          b.x += b.vx;
+          b.y += b.vy;
+          b.vy += b.gravity;
+          b.angle += b.spin;
+          b.life -= 0.011;
+
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, b.life);
+          if (b.kind === "daisy") {
+            drawMiniDaisy(b.x, b.y, b.size * 1.1, b.angle);
+          } else if (b.kind === "petal") {
+            ctx.translate(b.x, b.y);
+            ctx.rotate(b.angle);
+            ctx.fillStyle = "#FFFFFF";
+            ctx.strokeStyle = "#F4C95D";
+            ctx.beginPath();
+            ctx.ellipse(0, 0, b.size * 0.45, b.size * 0.88, 0, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.stroke();
+          } else {
+            const c = b.kind === "yellow" ? "#FFD966" : b.kind === "blue" ? "#A9D6F5" : "#A8C686";
+            ctx.fillStyle = c;
+            ctx.shadowColor = c;
+            ctx.shadowBlur = 12;
+            ctx.beginPath();
+            ctx.arc(b.x, b.y, b.size * 0.42, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        });
+
+        requestAnimationFrame(loop);
+      }
+
+      window.addEventListener("resize", () => { resize(); seed(); });
+      resize();
+      seed();
+      loop();
+
+      return { spawnBurst, spawnPetalShower };
+    })();
+
+    function createInteractiveFireworks(canvasId, hostId, allowClick = true) {
+      const canvas = document.getElementById(canvasId);
+      const host = document.getElementById(hostId);
+      if (!canvas || !host) return { start() {}, resize() {}, launch() {} };
+      const ctx = canvas.getContext("2d");
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      let w = 0, h = 0;
+      let stars = [];
+      let rockets = [];
+      let sparks = [];
+      let timer = 0;
+      let active = false;
+
+      function resize() {
+        const rect = host.getBoundingClientRect();
+        w = canvas.width = Math.max(280, rect.width);
+        h = canvas.height = Math.max(240, rect.height);
+        stars = [];
+        for (let i = 0; i < 65; i++) {
+          stars.push({ x: Math.random() * w, y: Math.random() * h * 0.68, r: 0.7 + Math.random() * 1.4, p: Math.random() * 6 });
+        }
+      }
+
+      function launch(tx, ty) {
+        const x = tx !== undefined ? tx : w * (0.16 + Math.random() * 0.68);
+        const y = ty !== undefined ? ty : h * (0.14 + Math.random() * 0.34);
+        const isBlue = Math.random() < 0.5;
+        rockets.push({
+          x,
+          y: h * 0.82,
+          ty: y,
+          vy: -(h * 0.82 - y) / 30,
+          color: isBlue ? "#A9D6F5" : "#FFD966"
+        });
+      }
+
+      function explode(x, y) {
+        const colors = ["#FFD966", "#A9D6F5", "#A8C686", "#FFFFFF", "#F4C95D", "#5FA8E8"];
+        const count = prefersReduced ? 16 : 44;
+        for (let i = 0; i < count; i++) {
+          const a = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.14;
+          const s = 1.2 + Math.random() * 3.2;
+          sparks.push({
+            x, y,
+            vx: Math.cos(a) * s,
+            vy: Math.sin(a) * s,
+            alpha: 1,
+            decay: 0.013 + Math.random() * 0.01,
+            color: colors[i % colors.length]
+          });
+        }
+      }
+
+      function loop() {
+        if (!active) return;
+        ctx.fillStyle = "rgba(11, 25, 48, 0.24)";
+        ctx.fillRect(0, 0, w, h);
+
+        stars.forEach(s => {
+          s.p += 0.025;
+          ctx.fillStyle = `rgba(255, 253, 245, ${0.3 + (Math.sin(s.p) + 1) * 0.35})`;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        if (!prefersReduced) {
+          timer++;
+          if (timer > 68) { launch(); timer = 0; }
+        }
+
+        for (let i = rockets.length - 1; i >= 0; i--) {
+          const r = rockets[i];
+          r.y += r.vy;
+          ctx.fillStyle = r.color;
+          ctx.fillRect(r.x - 1, r.y, 2, 10);
+          if (r.y <= r.ty) {
+            explode(r.x, r.y);
+            rockets.splice(i, 1);
+          }
+        }
+
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const sp = sparks[i];
+          sp.x += sp.vx;
+          sp.y += sp.vy;
+          sp.vy += 0.03;
+          sp.vx *= 0.985;
+          sp.alpha -= sp.decay;
+          if (sp.alpha <= 0) { sparks.splice(i, 1); continue; }
+          ctx.save();
+          ctx.globalAlpha = sp.alpha;
+          ctx.fillStyle = sp.color;
+          ctx.shadowColor = sp.color;
+          ctx.shadowBlur = 10;
+          ctx.beginPath();
+          ctx.arc(sp.x, sp.y, 2.2, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+        requestAnimationFrame(loop);
+      }
+
+      if (allowClick) {
+        host.addEventListener("click", e => {
+          const rect = host.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = Math.min(rect.height * 0.56, Math.max(rect.height * 0.12, e.clientY - rect.top));
+          launch(x, y);
+        });
+      }
+
+      window.addEventListener("resize", () => { if (active) resize(); });
+
+      return {
+        start() {
+          if (active) { resize(); return; }
+          active = true;
+          resize();
+          setTimeout(() => launch(w * 0.34, h * 0.25), 250);
+          setTimeout(() => launch(w * 0.66, h * 0.22), 750);
+          loop();
+        },
+        resize,
+        launch
+      };
+    }
+
+    const Page3WaveCanvas = (() => {
+      const canvas = document.getElementById("page3-blend-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      let t = 0;
+
+      function draw() {
+        const w = canvas.width = canvas.parentElement ? Math.max(300, canvas.parentElement.clientWidth) : 840;
+        const h = canvas.height = 218;
+        ctx.clearRect(0, 0, w, h);
+
+        const bg = ctx.createLinearGradient(0, 0, w, 0);
+        bg.addColorStop(0, "#FFD966");
+        bg.addColorStop(0.5, "#A8C686");
+        bg.addColorStop(1, "#245A91");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, w, h);
+
+        for (let layer = 0; layer < 3; layer++) {
+          ctx.beginPath();
+          ctx.moveTo(0, h);
+          for (let x = 0; x <= w; x += 24) {
+            const y = h * 0.55 + Math.sin(x * 0.012 + t + layer * 1.4) * 24 + Math.cos(x * 0.008 - t) * 12;
+            ctx.lineTo(x, y);
+          }
+          ctx.lineTo(w, h);
+          ctx.closePath();
+          ctx.fillStyle = layer === 0
+            ? "rgba(255, 217, 102, 0.34)"
+            : layer === 1
+              ? "rgba(169, 214, 245, 0.32)"
+              : "rgba(168, 198, 134, 0.45)";
+          ctx.fill();
+        }
+
+        t += 0.024;
+        requestAnimationFrame(draw);
+      }
+
+      draw();
+    })();
+
+    const CatchGame = (() => {
+      const wrap = document.getElementById("gameCanvasWrap");
+      const canvas = document.getElementById("catch-game-canvas");
+      const ctx = canvas.getContext("2d");
+      const scoreEl = document.getElementById("gameScoreLabel");
+      const startOv = document.getElementById("gameStartOverlay");
+      const winOv = document.getElementById("gameWinOverlay");
+
+      const GOAL = 15;
+      let w = 500, h = 340, basketX = 250;
+      const bw = 78, bh = 28;
+      let score = 0, running = false, items = [], tick = 0;
+      const keys = { l: false, r: false };
+
+      function resize() {
+        const rect = wrap.getBoundingClientRect();
+        w = canvas.width = Math.max(260, rect.width);
+        h = canvas.height = Math.max(240, rect.height);
+        basketX = Math.max(bw / 2, Math.min(w - bw / 2, basketX));
+      }
+
+      function drawDaisy(x, y, r, a) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(a);
+        ctx.fillStyle = "#FFFFFF";
+        ctx.strokeStyle = "#E5B94A";
+        for (let i = 0; i < 8; i++) {
+          ctx.save();
+          ctx.rotate((i * Math.PI) / 4);
+          ctx.beginPath();
+          ctx.ellipse(0, -r * 0.56, r * 0.24, r * 0.44, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.restore();
+        }
+        ctx.fillStyle = "#FFD966";
+        ctx.beginPath();
+        ctx.arc(0, 0, r * 0.34, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function loop() {
+        if (!running) return;
+        ctx.clearRect(0, 0, w, h);
+        if (keys.l) basketX = Math.max(bw / 2, basketX - 6);
+        if (keys.r) basketX = Math.min(w - bw / 2, basketX + 6);
+
+        tick++;
+        if (tick > 34) {
+          items.push({
+            x: 24 + Math.random() * (w - 48),
+            y: -18,
+            vy: 2 + Math.random() * 1.8,
+            r: 14,
+            a: Math.random() * 6,
+            s: (Math.random() - 0.5) * 0.06
+          });
+          tick = 0;
+        }
+
+        const by = h - 42;
+        for (let i = items.length - 1; i >= 0; i--) {
+          const d = items[i];
+          d.y += d.vy;
+          d.a += d.s;
+          drawDaisy(d.x, d.y, d.r, d.a);
+          if (d.y + d.r >= by && d.y <= by + bh && Math.abs(d.x - basketX) <= bw / 2 + 10) {
+            items.splice(i, 1);
+            score++;
+            scoreEl.textContent = `Caught: ${score} / ${GOAL}`;
+            if (score >= GOAL) {
+              running = false;
+              winOv.classList.remove("hidden");
+              AmbientCanvas.spawnPetalShower(true);
+              return;
+            }
+          } else if (d.y > h + 22) {
+            items.splice(i, 1);
+          }
+        }
+
+        ctx.fillStyle = "#245A91";
+        ctx.strokeStyle = "#FFD966";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(basketX - bw / 2, by);
+        ctx.lineTo(basketX + bw / 2, by);
+        ctx.lineTo(basketX + bw / 2 - 10, by + bh);
+        ctx.lineTo(basketX - bw / 2 + 10, by + bh);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        requestAnimationFrame(loop);
+      }
+
+      function moveClient(cx) {
+        const rect = canvas.getBoundingClientRect();
+        basketX = Math.max(bw / 2, Math.min(w - bw / 2, cx - rect.left));
+      }
+
+      canvas.addEventListener("mousemove", e => { if (running) moveClient(e.clientX); });
+      canvas.addEventListener("touchmove", e => {
+        if (running && e.touches[0]) {
+          e.preventDefault();
+          moveClient(e.touches[0].clientX);
+        }
+      }, { passive: false });
+      window.addEventListener("keydown", e => {
+        if (e.key === "ArrowLeft") keys.l = true;
+        if (e.key === "ArrowRight") keys.r = true;
+      });
+      window.addEventListener("keyup", e => {
+        if (e.key === "ArrowLeft") keys.l = false;
+        if (e.key === "ArrowRight") keys.r = false;
+      });
+
+      return {
+        start() {
+          resize();
+          score = 0;
+          items = [];
+          tick = 0;
+          scoreEl.textContent = `Caught: 0 / ${GOAL}`;
+          startOv.classList.add("hidden");
+          winOv.classList.add("hidden");
+          running = true;
+          loop();
+        },
+        resize
+      };
+    })();
+
+    window.addEventListener("DOMContentLoaded", () => {
+      applyPersonalization();
+
+      MusicController.play();
+      const unlockEvents = ["pointerdown", "click", "keydown", "touchstart"];
+      const handleFirstInteraction = () => {
+        MusicController.play();
+        unlockEvents.forEach(evt => document.removeEventListener(evt, handleFirstInteraction));
+      };
+      unlockEvents.forEach(evt => document.addEventListener(evt, handleFirstInteraction, { passive: true }));
+
+      const coupleFW = createInteractiveFireworks("couple-fw-canvas", "coupleFwHost", true);
+      const familyFW = createInteractiveFireworks("family-fw-canvas", "familyFwHost", true);
+      const proposalFW = createInteractiveFireworks("proposal-canvas", "proposalStage", false);
+      const finaleFW = createInteractiveFireworks("finale-canvas", "finalePanorama", false);
+
+      const openingSec = document.getElementById("section-opening");
+      const mainBook = document.getElementById("main-storybook");
+      const giftTrigger = document.getElementById("giftBoxTrigger");
+      let opened = false;
+
+      function openBook() {
+        if (opened) return;
+        opened = true;
+        giftTrigger.classList.add("opening");
+        AmbientCanvas.spawnBurst(window.innerWidth * 0.5, window.innerHeight * 0.5, 76);
+        MusicController.play();
+
+        setTimeout(() => openingSec.classList.add("closing"), 520);
+        setTimeout(() => {
+          openingSec.classList.add("hidden");
+          mainBook.classList.add("unlocked");
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              mainBook.classList.add("visible");
+              window.scrollTo({ top: 0, behavior: "smooth" });
+              setupObservers();
+            });
+          });
+        }, 1050);
+      }
+
+      document.getElementById("openSurpriseBtn").addEventListener("click", openBook);
+      giftTrigger.addEventListener("click", openBook);
+      giftTrigger.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openBook();
+        }
+      });
+
+      let currentPage = 1;
+      const totalPages = 6;
+      let restUnlocked = false;
+      const prevBtn = document.getElementById("prevLetterBtn");
+      const nextBtn = document.getElementById("nextLetterBtn");
+      const pageInd = document.getElementById("letterPageIndicator");
+      const progFill = document.getElementById("letterProgressFill");
+      const progLabel = document.getElementById("letterProgressLabel");
+      const unlockHint = document.getElementById("storyUnlockHint");
+      const restOfStory = document.getElementById("rest-of-story");
+
+      function unlockRestOfStory() {
+        if (restUnlocked) return;
+        restUnlocked = true;
+        restOfStory.classList.add("unlocked");
+        unlockHint.classList.add("unlocked");
+        unlockHint.innerHTML = `<i class="fa-solid fa-sparkles"></i> You've read all 6 letters! Scroll down to discover the rest of your surprise 🌼💛 <i class="fa-solid fa-arrow-down"></i>`;
+        AmbientCanvas.spawnBurst(window.innerWidth * 0.5, window.innerHeight * 0.5, 56);
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            restOfStory.classList.add("visible");
+            coupleFW.start();
+            finaleFW.start();
+            setupObservers();
+          });
+        });
+      }
+
+      unlockHint.addEventListener("click", () => {
+        if (restUnlocked) {
+          document.getElementById("section-couple").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      function showPage(n) {
+        currentPage = Math.max(1, Math.min(totalPages, n));
+        for (let i = 1; i <= totalPages; i++) {
+          const pageEl = document.getElementById(`letter-page-${i}`);
+          if (pageEl) pageEl.classList.toggle("active-page", i === currentPage);
+        }
+        pageInd.textContent = `Page ${currentPage} of ${totalPages}`;
+        progLabel.textContent = `Reading Page ${currentPage} of ${totalPages}`;
+        progFill.style.width = `${(currentPage / totalPages) * 100}%`;
+        prevBtn.disabled = currentPage === 1;
+        nextBtn.disabled = currentPage === totalPages;
+
+        if (currentPage === totalPages) {
+          unlockRestOfStory();
+        }
+      }
+
+      prevBtn.addEventListener("click", () => showPage(currentPage - 1));
+      nextBtn.addEventListener("click", () => showPage(currentPage + 1));
+
+      const couplePills = document.querySelectorAll("#coupleScenePills .scene-pill-btn");
+      const coupleViews = document.querySelectorAll(".couple-scene-item");
+      const coupleTitle = document.getElementById("coupleCaptionTitle");
+      const coupleText = document.getElementById("coupleCaptionText");
+
+      couplePills.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.dataset.scene, 10);
+          couplePills.forEach((b, i) => b.classList.toggle("active", i === idx));
+          coupleViews.forEach((v, i) => v.classList.toggle("active", i === idx));
+          coupleTitle.textContent = COUPLE_CAPTIONS[idx].title;
+          coupleText.textContent = COUPLE_CAPTIONS[idx].text;
+          if (idx === 0) coupleFW.start();
+        });
+      });
+
+      const familyPills = document.querySelectorAll("#familyMomentPills .scene-pill-btn");
+      const familyViews = document.querySelectorAll(".family-moment-view");
+      const familyTitle = document.getElementById("familyCaptionTitle");
+      const familyText = document.getElementById("familyCaptionText");
+
+      familyPills.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.dataset.moment, 10);
+          familyPills.forEach((b, i) => b.classList.toggle("active", i === idx));
+          familyViews.forEach((v, i) => v.classList.toggle("active", i === idx));
+          familyTitle.textContent = FAMILY_CAPTIONS[idx].title;
+          familyText.textContent = FAMILY_CAPTIONS[idx].text;
+          if (idx === 4) familyFW.start();
+        });
+      });
+
+      const pgTabs = document.querySelectorAll(".playground-tab");
+      const pgPanels = document.querySelectorAll(".playground-panel");
+      pgTabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+          pgTabs.forEach(t => {
+            t.classList.remove("active");
+            t.setAttribute("aria-selected", "false");
+          });
+          pgPanels.forEach(p => p.classList.remove("active"));
+          tab.classList.add("active");
+          tab.setAttribute("aria-selected", "true");
+          const targetPanel = document.getElementById(tab.dataset.tab);
+          if (targetPanel) targetPanel.classList.add("active");
+          if (tab.dataset.tab === "pg-game") CatchGame.resize();
+        });
+      });
+
+      const daisyGrid = document.getElementById("daisy30Grid");
+      const daisyDisplay = document.getElementById("daisyNoteDisplay");
+      const daisyCounter = document.getElementById("daisy30Counter");
+      const all30Banner = document.getElementById("all30Banner");
+      const openedDaisies = new Set();
+      let all30Celebrated = false;
+
+      DAISY_30_MESSAGES.forEach((msg, idx) => {
+        const tile = document.createElement("button");
+        tile.type = "button";
+        tile.className = "daisy-tile";
+        tile.innerHTML = `<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#svg-daisy"></use></svg><span>#${idx + 1}</span>`;
+        tile.addEventListener("click", () => {
+          tile.classList.add("opened");
+          tile.classList.remove("just-bloomed");
+          void tile.offsetWidth;
+          tile.classList.add("just-bloomed");
+          openedDaisies.add(idx);
+
+          daisyDisplay.textContent = `"${msg}"`;
+          const rect = tile.getBoundingClientRect();
+          AmbientCanvas.spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 16);
+
+          if (openedDaisies.size === DAISY_30_MESSAGES.length) {
+            daisyCounter.classList.add("complete");
+            daisyCounter.innerHTML = `<i class="fa-solid fa-sparkles"></i> All 30 daisies bloomed! 🌼💛💙`;
+            if (!all30Celebrated) {
+              all30Celebrated = true;
+              daisyGrid.classList.add("all-bloomed");
+              all30Banner.classList.add("show");
+              AmbientCanvas.spawnPetalShower(true);
+              setTimeout(() => AmbientCanvas.spawnPetalShower(true), 650);
+              setTimeout(() => AmbientCanvas.spawnPetalShower(true), 1350);
+              showToast("All 30 daisies bloomed for you, Yajaira! 🌼💛💙");
+            }
+          } else {
+            daisyCounter.innerHTML = `<i class="fa-solid fa-seedling"></i> ${openedDaisies.size} of 30 daisies bloomed`;
+          }
+        });
+        daisyGrid.appendChild(tile);
+      });
+
+      document.getElementById("petalShowerBtn").addEventListener("click", () => {
+        AmbientCanvas.spawnPetalShower(false);
+        showToast("A shower of daisies just for you! 🌼");
+      });
+
+      const secretModal = document.getElementById("secretModal");
+      document.getElementById("goldenDaisyBtn").addEventListener("click", () => {
+        secretModal.classList.add("open");
+        requestAnimationFrame(() => secretModal.classList.add("visible"));
+        AmbientCanvas.spawnBurst(window.innerWidth * 0.5, window.innerHeight * 0.5, 42);
+      });
+      function closeSecretModal() {
+        secretModal.classList.remove("visible");
+        setTimeout(() => secretModal.classList.remove("open"), 320);
+      }
+      document.getElementById("closeSecretModalBtn").addEventListener("click", closeSecretModal);
+      secretModal.addEventListener("click", e => { if (e.target === secretModal) closeSecretModal(); });
+
+      document.getElementById("startCatchGameBtn").addEventListener("click", () => CatchGame.start());
+      document.getElementById("replayCatchGameBtn").addEventListener("click", () => CatchGame.start());
+
+      const propTriggerWrap = document.getElementById("proposalTriggerWrap");
+      const propFlow = document.getElementById("proposalRevealFlow");
+      const propChoices = document.getElementById("proposalChoices");
+      const propYesCard = document.getElementById("proposalYesCard");
+
+      document.getElementById("startProposalBtn").addEventListener("click", () => {
+        propTriggerWrap.style.display = "none";
+        propFlow.classList.add("active");
+        proposalFW.start();
+        AmbientCanvas.spawnBurst(window.innerWidth * 0.5, window.innerHeight * 0.5, 68);
+        requestAnimationFrame(() => requestAnimationFrame(() => propFlow.classList.add("visible")));
+      });
+
+      document.querySelectorAll(".proposal-yes-trigger").forEach(btn => {
+        btn.addEventListener("click", () => {
+          propChoices.style.display = "none";
+          const today = new Date().toLocaleDateString("en-US", {
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+          });
+          document.getElementById("certYesDate").textContent = today;
+          propYesCard.classList.add("show");
+          AmbientCanvas.spawnPetalShower(true);
+          setTimeout(() => AmbientCanvas.spawnPetalShower(true), 700);
+          proposalFW.launch();
+          setTimeout(() => proposalFW.launch(), 400);
+          showToast("Ray & Yajaira — A Dream of Forever! 💛💙🌿");
+        });
+      });
+
+      document.getElementById("downloadCertPngBtn").addEventListener("click", async () => {
+        try {
+          showToast("Preparing your Forever Certificate PNG...");
+          const el = document.getElementById("foreverCertificateExport");
+          const canvas = await html2canvas(el, { scale: 2, backgroundColor: "#FFFDF5" });
+          const link = document.createElement("a");
+          link.download = "Ray-and-Yajaira-Forever-Certificate.png";
+          link.href = canvas.toDataURL("image/png");
+          link.click();
+          showToast("Forever Certificate saved as PNG! 🌼");
+        } catch (err) {
+          showToast("Could not generate PNG. Please try Print instead.");
+        }
+      });
+
+      document.getElementById("downloadCertPdfBtn").addEventListener("click", async () => {
+        try {
+          showToast("Preparing your Forever Certificate PDF...");
+          const el = document.getElementById("foreverCertificateExport");
+          const canvas = await html2canvas(el, { scale: 2, backgroundColor: "#FFFDF5" });
+          const imgData = canvas.toDataURL("image/png");
+          const { jsPDF } = window.jspdf;
+          const pdf = new jsPDF({ orientation: "portrait", unit: "pt", format: "a4" });
+          const pageWidth = pdf.internal.pageSize.getWidth();
+          const margin = 36;
+          const imgWidth = pageWidth - margin * 2;
+          const imgHeight = (canvas.height * imgWidth) / canvas.width;
+          pdf.addImage(imgData, "PNG", margin, margin, imgWidth, imgHeight);
+          pdf.save("Ray-and-Yajaira-Forever-Certificate.pdf");
+          showToast("Forever Certificate saved as PDF! 🌼");
+        } catch (err) {
+          showToast("Could not generate PDF. Please try Print instead.");
+        }
+      });
+
+      document.getElementById("printCertBtn").addEventListener("click", () => window.print());
+
+      document.getElementById("replayAllBtn").addEventListener("click", () => {
+        opened = false;
+        restUnlocked = false;
+        giftTrigger.classList.remove("opening");
+        mainBook.classList.remove("visible", "unlocked");
+        restOfStory.classList.remove("visible", "unlocked");
+        unlockHint.classList.remove("unlocked");
+        unlockHint.innerHTML = `<i class="fa-solid fa-book-open"></i> Read through all 6 pages using <strong>Next Page</strong> to unlock the rest of your surprise 🌼`;
+        openingSec.classList.remove("hidden", "closing");
+        showPage(1);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        showToast("Replaying A Forever Kind of Love 🌼");
+      });
+
+      function setupObservers() {
+        const revealEls = document.querySelectorAll(".reveal");
+        const obs = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in-view");
+              if (entry.target.id === "finalePanorama") finaleFW.resize();
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => obs.observe(el));
+      }
+    });
+  </script>
+</body>
+</html>
